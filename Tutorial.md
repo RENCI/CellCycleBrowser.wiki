@@ -1,5 +1,7 @@
 Welcome to the tutorial for the Cell Cycle Browser (version 1.0). When you follow along the tutorial, you can check out the [Glossary of Terms](glossary) if you encounter terms you don't quite understand. The bullet points provide a quick-start to the tutorial. The text below each bullet point provides more in-depth information for understanding the finer features of the browser.
 
+# Section I: Visualizing the Cell Cycle
+
 * Navigate your browser to https://cellcycle.renci.org.
 
   The Browser is divided into four panels:
@@ -7,3 +9,136 @@ Welcome to the tutorial for the Cell Cycle Browser (version 1.0). When you follo
   * The Data Panel, in the center, displays one or more tracks of single-cell data. Time-series traces from individual cells are represented as a heat map in which the intensity of signal is denoted by a change in color.
   * The Model Panel, on the left-hand side, displays a graphical representation of the cell cycle based on a computational model.
   * The Analysis Panel, on the right-hand site, displays analysis plots that provide additional information about the experimental and simulated data.
+
+## Time-Series Analysis
+
+* Load the “RPE-1 Demo Workspace” by selecting it from the Workspace dropdown menu.
+
+  This data set contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain two fluorescent reporters: PCNA-mCherry and 53BP1-mVenus. In the browser, each reporter occupies a separate track, which displays a particular feature of the reporter. The feature for a track is written in italics next to the reporter name (e.g., PCNA – Count). In this workspace, both PCNA and 53BP1 are represented by the feature “Count”, which indicates the number of PCNA or 53BP1 foci for each cell over time. Other features could include mean intensity or cell size.
+
+  Each track is collapsible. When a track is collapsed, the average time series remains visible.
+
+* Mouse over the shaded rectangles in the 53BP1-mVenus track to see raw values for the number of 53BP1 foci over time for an individual cell.
+
+  [insert image of mouse hovering over rectangle to evoke value popup]
+
+  This dataset contains single-cell traces for two fluorescent reporters, PCNA and 53BP1, in retinal pigment epithelial cells. Each reporter occupies a separate track, which displays single-cell traces for a particular feature of a biosensor (e.g., number of 53BP1 foci, mean intensity of OCT4)
+
+* Plot a time-series for 53BP1 foci for an individual cell by clicking the button next to a row of single-cell data.
+
+  [insert image of radio button]
+
+  Time-series for individual cells can be visualized in the Time Series plot in the Plot Panel. 
+The average trace for an entire track is shown in bold. Traces for individual cells are shown in thin.
+
+  If you mouse over a particular time series trace, the browser displays...
+
+Examine the traces for PCNA in the PCNA-mCherry track. Note that the have the same overall pattern: a stretch of light gray, followed by a stretch of increasing gray intensity, followed by another stretch of light gray.
+
+[show example strip of PCNA]
+
+This pattern corresponds to the cell cycle phases G1, S, and G2/M. Although the patterns are qualitatively similar, some traces show more intense gray values than other traces. It is often useful to rescale all the traces so that the minimum and maximum gray values are the same. Such rescaling emphasizes the temporal behavior rather than the amplitude of the signals.
+
+* Rescale the traces for PCNA by clicking on the rescale button.
+
+[insert image of radio button]
+
+Note that the gray values show a greater dynamic range and that traces look more similar.
+
+It is often useful to align single-cell traces according to when the cell cycle begins or ends. The browser allows you to left align or right align the single cell traces.
+
+* Align single-cell traces to the end of the cell cycle using the right-align button
+
+[insert image of right-align button]
+
+Notice that the dark gray values in the PCNA track representing the S/G2 transition are better aligned than when the traces were aligned to the beginning of the cell cycle. Note also that changing the alignment also updates the Time Series plot. 
+
+You can also stretch data so that all traces are aligned at both the beginning and end of the cell cycle. When the stretching option is selected, individual traces are warped and the time axis is replaced by a percentage axis.
+
+* Stretch single-cell traces to a common time axis using the stretch-align button
+
+[insert image of stretch-align button]
+
+Note that stretching the traces changes the x-axis from time units to % completion, since the time units have been distorted for individual cells.
+
+## Growth Curve Analysis
+
+Let’s now examine the other analysis plot: the growth curve. It is calculated from the average cell cycle duration using the formula: . So, we would expect that cells with a shorter cell cycle duration would proliferate faster and show a steeper growth curve. Let’s now compare the cell cycle of RPE-1 cells to that of stem cells. You can load tracks for H9 human stem cells by selecting the dataset from the dropdown menu:
+
+* Load the “H9 OCT4 Data” by selecting it from the Dataset dropdown menu.
+
+Take a look at the Growth Curves plot in the Plot Panel. Note that there are now two curves: one for RPE cells and one for H9 stem cells. Growth curves are calculated based on the average cell cycle duration 
+
+Note that the traces from RPE and H9 cells come from a separate data source. A data source constitutes a group of cells from a single live-cell experiment. Typically, these are cells imaged in the same well or a nearby well. Cells from the same data source may contain more than one biosensor and multiple features per biosensor. There is only one growth curve per data source. 
+
+## Cell Cycle Analysis (Phase Distributions)
+
+For certain data sets, we can also perform a virtual cell cycle analysis by flow cytometry. If information about cell cycle phase is known for individual cells, we can construct a scatter plot of the steady-state distribution of a large number of cells.
+
+* Load the “FUCCI Live-Cell Data” by selecting it from the Dataset dropdown menu.
+
+Note that there is phase information for this data track. This is because it has been added as a feature. Future versions of CCB may include the ability to impute phase locations based on single cell data.
+
+Examine the cell cycle analysis plot. It is constructed from time-lapse traces of individual cells using the formula described in Toettcher et al.
+
+Note cell cycle analysis only once per data source the contains phase information. Thus, time-series and growth curve analysis are shown for all data sets with single-cell traces, but phase information is only shown when it is known.
+
+As we shall see, phase information can also be inferred using a computational model of cell cycle progression. 
+
+Since the phase information has been annoted, we can overlay phase status onto single cell traces:
+
+* Click on the phase-overlay button to show phase information atop single-cell traces.
+
+#Section II. Simulating and Perturbing the Cell Cycle
+
+David, please explain map visualization. Each species digram mirrored, Interaction between species, etc. Click on phases changes tabs, etc. If highlight species, highlights same species in all phases, etc.
+
+Can only load one model
+
+Stars indicate models belonging to a workspace
+
+Future versions of the Browser will allow users to load multiple models with multiple simulations.
+
+* Run a model simulation by clicking the green “Run Simulation” button. 
+
+[image of mouse clicking Run Simulation button]
+
+When the user clicks the simulation button, the Browser simulates the cell cycle progression for a number of individual cells, which can be changed using the slide controls:
+
+[image of number of cells slider]
+
+Number of sims = number of instances of Gillespie algorithm. With large numbers of cells or particular parameter values, simulations can take a long time. You can cancel a simulation by clicking the red x that appears after clicking the Run Simulation botton. Future versions may include ability to watch Gillespie progress through cell cycle
+
+After the simulation completes, you will see 3 new tracks in the track panel. Note that the first track contains phase information. This is because models keep track of the phase of each cell and can indicate when a given cell transitions between phases. 
+
+Note that the simulation also produced a 53BP1 trace and a p16 trace. 53BP1 was also measured in the data set, and can be directly compared to the simulation. p16 is a new species present in the model but not in the experimental data. It could be useful for predicting what the behavior of p16 might be if it were to be measured experimentally.
+
+##Expression Levels
+
+Let's now change the expression levels of one of the species in the model. You can think of this as over-expressing a particular protein. Notice that all species in this model--53BP1, PCNA, and p16--are shown at '1x' levels. Although the absolute levels of each species differ, these represent the basal levels of each protein. Sliding the button for a species to the right induces an increase fold change in expression. Sliding to the left shows a fold reduction in that specieis level. Reducing the fold change far enough to the left results in complete elimination of the species. This action is equivalent to "knocking" out the species.
+
+* Increase the level of DNA damage in the model by increasing the 53BP1 Expression level slider.
+
+Note that when you increase the expression of a species, its size increase on the cell cycle map. You may double-click on the small circle to return to the 1x value.
+
+Increasing the expression of 53BP1 is expected to lengthen the cell cycle, since 53BP1 negatively regulates the G1/S transition and the G2-M/G1 transition.
+
+* Simulate the model again to determine the change in cell cycle duration.
+
+Examine the average cell cycle length for this simulation. It has increased from XX to YY hours.
+
+##Species-Phase Interactions
+
+Another important parameter in the model is the effect of a species on the transition between phases. For example, expression of a strong cyclin dependent kinase inhibitor, such as p16, will slow progress through G1. Note that p16 shows a blue inhibitory connection to the G1/S transition in the map diagram.
+
+* Under Species->Phase interactions, click the G2 tab. Then slide the button for 53BP1->G2 to the left, making this influence even more strongly negative. Simulate the model.
+
+Notice that not only has the cell cycle lengthened, but that the duration of G2 specifically has increased. This may be seen in the cell cycle analysis plot. This could represent a stronger G2 checkpoint in the presence of DNA damage.
+
+##Another way to alter the model is to change the way that species interact with each other. For example, 
+
+* Under Species->Species interactions, click the G1 tab. Increase the 53BP1->p16 button from 1 to 2.
+
+This strengthens the interaction between DNA damage and p16 expression. So the same amount of damage lengthens the cell cycle duration by producing a more potent increase in p16 levels. Since p16 expression slows the G1/S transition, strengthening the interaction between 53BP1 and p16 increases cell cycle length.
+
+
