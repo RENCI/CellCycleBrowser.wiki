@@ -7,7 +7,7 @@ Welcome to the Cell Cycle Browser tutorial. As you follow along the tutorial, yo
   The Browser is divided into four panels:
   * The Data Selection panel, stretching across the top of the browser, allows you to select a workspace consisting of a collection of live-cell datasets and cell-cycle models. You can also add/remove live-cell datasets, switch between models, and choose analysis plots to display.  
   * The Data Browser panel, in the center, displays one or more tracks of single-cell data and/or model simulation output. Time-series traces from individual cells are represented as a heat map in which the intensity of signal is denoted by a change in color (white: low, black: high).
-  * The Model panel, on the left-hand side, displays a graphical representation of the cell cycle based on a computational model, along with controls to adjust the model and visualization.
+  * The Model panel, on the left-hand side, displays a graphical representation of the cell cycle based on a computational model, along with controls to adjust the model, updating the visualization.
   * The Analysis Plots panel, on the right-hand site, displays different analysis plots that provide additional information about the experimental and simulated data.
 
 ## Time-Series Analysis
