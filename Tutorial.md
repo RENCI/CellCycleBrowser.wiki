@@ -1,4 +1,4 @@
-Welcome to the Cell Cycle Browser tutorial. As you follow along the tutorial, you can check out the [Glossary of Terms](glossary) if you encounter terms you don't understand. The bullet points provide a quick-start to the tutorial. The text below each bullet point provides more in-depth information for understanding the finer features of the browser.
+Welcome to the Cell Cycle Browser tutorial. As you follow along the tutorial, you can check out the [Glossary](glossary) of terms if you encounter terms you don't understand. The bullet points provide a quick-start to the tutorial. The text below each bullet point provides more in-depth information for understanding the finer features of the browser.
 
 # Section I: Visualizing the Cell Cycle
 
@@ -14,9 +14,11 @@ Welcome to the Cell Cycle Browser tutorial. As you follow along the tutorial, yo
 
 * Load the “RPE-1 Demo Workspace” by selecting it from the Workspace dropdown menu.
 
-  This data set contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain two fluorescent reporters: PCNA-mCherry and 53BP1-mVenus. In the browser, each reporter occupies a separate track, which displays a particular feature of the reporter. The feature for a track is written in italics next to the reporter name (e.g., PCNA – Count). In this workspace, both PCNA and 53BP1 are represented by the feature “Count”, which indicates the number of PCNA or 53BP1 foci for each cell over time. Other features could include mean intensity or cell size.
+    ![Workspace selection](https://github.com/RENCI/CellCycleBrowser/blob/master/tutorial/WorkspaceSelection_01.png)
 
-  Each track is collapsible. When a track is collapsed, the average time series remains visible.
+    This data set contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain two fluorescent reporters: PCNA-mCherry and 53BP1-mVenus. In the browser, each reporter occupies a separate track, which displays a particular feature of the reporter. The feature for a track is written in italics next to the reporter name (e.g., PCNA – Count). In this workspace, both PCNA and 53BP1 are represented by the feature “Count”, which indicates the number of PCNA or 53BP1 foci for each cell over time. Other features could include mean intensity or cell size.
+
+    Each track is collapsible. When a track is collapsed, the average time series remains visible.
 
 * Mouse over the shaded rectangles in the 53BP1-mVenus track to see raw values for the number of 53BP1 foci over time for an individual cell.
 
