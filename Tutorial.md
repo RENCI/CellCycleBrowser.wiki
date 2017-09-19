@@ -1,4 +1,4 @@
-Welcome to the tutorial for the Cell Cycle Browser (version 1.0). When you follow along the tutorial, you can check out the [Glossary of Terms](glossary) if you encounter terms you don't quite understand. The bullet points provide a quick-start to the tutorial. The text below each bullet point provides more in-depth information for understanding the finer features of the browser.
+Welcome to the tutorial for the Cell Cycle Browser. When you follow along the tutorial, you can check out the [Glossary of Terms](glossary) if you encounter terms you don't quite understand. The bullet points provide a quick-start to the tutorial. The text below each bullet point provides more in-depth information for understanding the finer features of the browser.
 
 # Section I: Visualizing the Cell Cycle
 
