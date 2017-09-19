@@ -24,7 +24,7 @@ Welcome to the Cell Cycle Browser tutorial. As you follow along the tutorial, yo
 
     ![Value tooltip](https://github.com/RENCI/CellCycleBrowser/blob/master/tutorial/ValueTooltip_01.png)
 
-    This dataset contains single-cell traces for two fluorescent reporters, PCNA and 53BP1, in retinal pigment epithelial cells. Each reporter occupies a separate track, which displays single-cell traces for a particular feature of a biosensor (e.g., number of 53BP1 foci, mean intensity of OCT4)
+    **This dataset contains single-cell traces for two fluorescent reporters, PCNA and 53BP1, in retinal pigment epithelial cells. Each reporter occupies a separate track, which displays single-cell traces for a particular feature of a biosensor (e.g., number of 53BP1 foci, mean intensity of OCT4) XXX: This is redundant with text above**
 
 * Plot a time-series for 53BP1 foci for an individual cell by clicking the button next to a row of single-cell data.
 
