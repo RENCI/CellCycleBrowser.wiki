@@ -1,4 +1,4 @@
-The Cell Cycle Browser (CCB) (version 1.0) is an interactive tool for exploring, simulating, and perturbing the human cell cycle.  It was developed in the spirit of the UCSC Genome Browser, which provides a graphical view of genome sequence data along the physical coordinates of the chromosomes (https://genome.ucsc.edu). Unlike the Genome Browser, however, the primary axis of the CCB browser is time. In its most basic functionality, the CCB displays time series data representing various molecular activities over the course of a single cell cycle. Single-cell traces from time-lapse fluorescent microscopy experiments—representing different biological activities from multiple cell lines—may be aligned in time to examine the temporal sequence of cell cycle events.
+The Cell Cycle Browser (CCB) is an interactive tool for exploring, simulating, and perturbing the human cell cycle.  It was developed in the spirit of the UCSC Genome Browser, which provides a graphical view of genome sequence data along the physical coordinates of the chromosomes (https://genome.ucsc.edu). Unlike the Genome Browser, however, the primary axis of the CCB browser is time. In its most basic functionality, the CCB displays time series data representing various molecular activities over the course of a single cell cycle. Single-cell traces from time-lapse fluorescent microscopy experiments—representing different biological activities from multiple cell lines—may be aligned in time to examine the temporal sequence of cell cycle events.
 
 **Contributors**
 
@@ -17,4 +17,4 @@ This work was supported by a medical research grant from W. M. Keck Foundation.
  
 To learn the full suite of functionalities of the tool, follow along in this [Cell Cycle Browser Tutorial](tutorial).
 
-
+Version number:  v1.0
