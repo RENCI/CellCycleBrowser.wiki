@@ -5,7 +5,7 @@ Welcome to the Cell Cycle Browser tutorial. As you follow along the tutorial, yo
 * Navigate your browser to https://cellcycle.renci.org.
 
   The Browser is divided into four panels:
-  * The Data Selection Panel, stretching across the top of the browser, allows you to select a workspace consisting a collection of live-cell datasets and cell-cycle models. You can also add/remove live-cell datasets, select a different model, and choose analysis plots to display.  
+  * The Data Selection Panel, stretching across the top of the browser, allows you to select a workspace consisting of a collection of live-cell datasets and cell-cycle models. You can also add/remove live-cell datasets, select a different model, and choose analysis plots to display.  
   * The Data Panel, in the center, displays one or more tracks of single-cell data. Time-series traces from individual cells are represented as a heat map in which the intensity of signal is denoted by a change in color.
   * The Model Panel, on the left-hand side, displays a graphical representation of the cell cycle based on a computational model.
   * The Analysis Panel, on the right-hand site, displays analysis plots that provide additional information about the experimental and simulated data.
