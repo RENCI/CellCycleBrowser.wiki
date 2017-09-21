@@ -101,35 +101,29 @@ For certain datasets, we can also perform a virtual flow cytometry cell cycle an
 
 The CCB enables you to simulate simulate cell cycle progression using computational models that describe both the relationships between molecular activities and how each molecule affects progression through each cell cycle phase.
 
-The left panel shows a visualization of the model parameters. The model contains expression levels per species, species to phase interactions, and species to species interactions per phase. Each species is represented as a circular node, with size proportional to expression level (as a fold change compared to the initial value specified value in the model). The species are replicated for each phase, and links between species and between species and the transitions between phases indicate the interaction between those entities, color-mapped from blue (inhibiting) through grey to red (promoting). 
+The map visualization in the left panel shows a representation of the model parameters. The model contains expression levels per species, species to phase interactions, and species to species interactions per phase. Each species is represented as a circular node, with size proportional to expression level (as a fold change compared to the initial value specified value in the model). The species are replicated for each phase, and links between species and between species and the transition lines between phases indicate the interaction between those entities, color-mapped from blue (inhibiting) through grey to red (promoting). 
 
 ![Map visualization](https://user-images.githubusercontent.com/289957/30710732-851dedae-9ed4-11e7-821c-1a5d10475325.png)
 
 * Mouseover any species to highlight all interactions with that species, mouseover any link to show all interactions between those species (or that species and all phases), and mouseover any transition line to show all interactions with any phase.
 
-![Map mouseover](https://user-images.githubusercontent.com/289957/30711045-7e98122e-9ed5-11e7-9753-36f84b811858.png)
+    ![Map mouseover](https://user-images.githubusercontent.com/289957/30711045-7e98122e-9ed5-11e7-9753-36f84b811858.png)
 
-David, please explain map visualization. Each species digram mirrored, Interaction between species, etc. Click on phases changes tabs, etc. If highlight species, highlights same species in all phases, etc.
+    Sliders below the map visualization enable model and simulation parameters. Click any phase in the map visualization to active the slider tabs for that phase (and vice versa). You can change models with the Model dropdown above the map visualization. Only one model can be loaded at a time. Stars next to the model indicate models belonging to the current workspace. Future versions of the CCB with enable users to compare multiple models and simulation runs at the same time.
 
-Can only load one model
+* Run a model simulation by clicking the green Run simulation button. A red cancel button will appear to enable you to cancel the simulation. Any error messages will appear in a red box below the Run simulation button.
 
-Stars indicate models belonging to a workspace
+    ![Run simulation button](https://user-images.githubusercontent.com/289957/30711565-26e743c2-9ed7-11e7-8ae4-fa2cf89f5bec.png)
 
-Future versions of the Browser will allow users to load multiple models with multiple simulations.
+    Cell cycle progression is simulated for a number of individual cells, which can be adjusted using the Number of cells slider control:
 
-* Run a model simulation by clicking the green “Run Simulation” button. 
+    ![Number of cells slider](https://user-images.githubusercontent.com/289957/30711635-60906716-9ed7-11e7-922e-32b94b649e60.png)
 
-[image of mouse clicking Run Simulation button]
+    The number of cells equals the number of instances of the Gillespie algorithm run. With large numbers of cells or particular parameter values, simulations can take a long time. You can cancel a simulation by clicking the red cancel button that appears after clicking the Run simulation button. Future versions may include the ability to watch the Gillespie algorithm progress through the cell cycle.
 
-When the user clicks the simulation button, the Browser simulates the cell cycle progression for a number of individual cells, which can be changed using the slide controls:
+    After the simulation completes, you will see 3 new tracks in the Data Browser panel. Note that the first track contains phase information. This is because simulations keep track of the phase of each cell and can indicate when a given cell transitions between phases. 
 
-[image of number of cells slider]
-
-Number of sims = number of instances of Gillespie algorithm. With large numbers of cells or particular parameter values, simulations can take a long time. You can cancel a simulation by clicking the red x that appears after clicking the Run Simulation botton. Future versions may include ability to watch Gillespie progress through cell cycle
-
-After the simulation completes, you will see 3 new tracks in the track panel. Note that the first track contains phase information. This is because models keep track of the phase of each cell and can indicate when a given cell transitions between phases. 
-
-Note that the simulation also produced a 53BP1 trace and a p16 trace. 53BP1 was also measured in the data set, and can be directly compared to the simulation. p16 is a new species present in the model but not in the experimental data. It could be useful for predicting what the behavior of p16 might be if it were to be measured experimentally.
+    Note that the simulation also produced a 53BP1 trace and a p16 trace. 53BP1 was also measured in the RPE-1 Cell Line Data, and can be directly compared to the simulation. p16 is a new species present in the model but not in the experimental data. It could be useful for predicting what the behavior of p16 might be if it were to be measured experimentally.
 
 ## Expression Levels
 
