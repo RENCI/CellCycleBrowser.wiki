@@ -123,34 +123,36 @@ The map visualization in the left panel shows a representation of the model para
 
     After the simulation completes, you will see 3 new tracks in the Data Browser panel. Note that the first track contains phase information. This is because simulations keep track of the phase of each cell and can indicate when a given cell transitions between phases. 
 
-    Note that the simulation also produced a 53BP1 trace and a p16 trace. 53BP1 was also measured in the RPE-1 Cell Line Data, and can be directly compared to the simulation. p16 is a new species present in the model but not in the experimental data. It could be useful for predicting what the behavior of p16 might be if it were to be measured experimentally.
+    Note that the simulation also produced a 53BP1 trace and a p16 trace. 53BP1 was also measured in the RPE-1 Cell Line Data, and can be directly compared to the simulation. p16 is a new species present in the model but not in the experimental data. It could be useful for predicting what the behavior of p16 might be if it were to be measured experimentally. `XXX: Is it worth explaining why there are three species in the model, but only two in the simulation output???`
 
 ## Expression Levels
 
-Let's now change the expression levels of one of the species in the model. You can think of this as over-expressing a particular protein. Notice that all species in this model--53BP1, PCNA, and p16--are shown at '1x' levels. Although the absolute levels of each species differ, these represent the basal levels of each protein. Sliding the button for a species to the right induces an increase fold change in expression. Sliding to the left shows a fold reduction in that specieis level. Reducing the fold change far enough to the left results in complete elimination of the species. This action is equivalent to "knocking" out the species.
+Let's now change the expression level of one of the species in the model. You can think of this as over-expressing a particular protein. Notice that all species in this model--53BP1, PCNA, and p16--are shown at '1x' levels, as shows in the Expression levels sliders. Although the absolute levels of each species differ, these represent the basal levels of each protein. Moving the expression level slider for a species to the right results in an fold increase in expression. Sliding to the left results in a fold reduction. Reducing the fold change far enough to the left results in complete elimination of the species. This action is equivalent to "knocking" out the species.
 
-* Increase the level of DNA damage in the model by increasing the 53BP1 Expression level slider.
+* Increase the level of DNA damage in the model by increasing the 53BP1 Expression level slider `XXX: Say by how much?`.
 
-Note that when you increase the expression of a species, its size increase on the cell cycle map. You may double-click on the small circle to return to the 1x value.
+    Note that when you increase the expression of a species, its size increases in the map visualization. You may double-click on the small circle to return to the 1x value.
 
-Increasing the expression of 53BP1 is expected to lengthen the cell cycle, since 53BP1 negatively regulates the G1/S transition and the G2-M/G1 transition.
+    Increasing the expression of 53BP1 is expected to lengthen the cell cycle, since 53BP1 negatively regulates the G1/S transition and the G2-M/G1 transition.
 
-* Simulate the model again to determine the change in cell cycle duration.
+* Click the Run simulation button to simulate the model again and determine the change in cell cycle duration.
 
-Examine the average cell cycle length for this simulation. It has increased from XX to YY hours.
+    Examine the average cell cycle length for this simulation. Its duration should have increased.
 
-## Species-Phase Interactions
+## Species→Phase Interactions
 
-Another important parameter in the model is the effect of a species on the transition between phases. For example, expression of a strong cyclin dependent kinase inhibitor, such as p16, will slow progress through G1. Note that p16 shows a blue inhibitory connection to the G1/S transition in the map diagram.
+Other important parameters in the model are the effects of species on the transitions between phases. For example, expression of a strong cyclin dependent kinase inhibitor, such as p16, will slow progress through G1. Note that p16 shows a blue inhibitory connection to the G1/S transition in the map diagram `XXX: Note that in the current version of the RPE-1 model this is not the case`. `XXX: Discuss what the interaction parameters represent, e.g. rate equations exponents?`
 
-* Under Species->Phase interactions, click the G2 tab. Then slide the button for 53BP1->G2 to the left, making this influence even more strongly negative. Simulate the model.
+* Click the G2 phase in the map visualization. Note that this activates the G2 tab for the Species→phase interaction sliders. Now move the slider for 53BP1→G2 to the left, making this influence even more strongly negative `XXX: Say how much to slide?`. Simulate the model.
 
-Notice that not only has the cell cycle lengthened, but that the duration of G2 specifically has increased. This may be seen in the cell cycle analysis plot. This could represent a stronger G2 checkpoint in the presence of DNA damage.
+    Notice that not only has the cell cycle lengthened, but that the duration of G2 specifically has increased. This may be seen in the simulation output tracks and the Cell Cycle Analysis plot. This effect could represent a stronger G2 checkpoint in the presence of DNA damage.
 
-## Another way to alter the model is to change the way that species interact with each other. For example, 
+## Species→Species Interactions
 
-* Under Species->Species interactions, click the G1 tab. Increase the 53BP1->p16 button from 1 to 2.
+Another way to alter the model is to change the way that species interact with each other. These species→species interactions can change during the cell cycle, and are specified for each phase. 
 
-This strengthens the interaction between DNA damage and p16 expression. So the same amount of damage lengthens the cell cycle duration by producing a more potent increase in p16 levels. Since p16 expression slows the G1/S transition, strengthening the interaction between 53BP1 and p16 increases cell cycle length.
+* Under Species→species interactions, click the G1 tab. Increase the 53BP1→p16 button from 1 to 2.
+
+    This strengthens the interaction between DNA damage and p16 expression. So the same amount of damage lengthens the cell cycle duration by producing a more potent increase in p16 levels. Since p16 expression slows the G1/S transition `XXX: Again, not in the current RPE-1 model`, strengthening the interaction between 53BP1 and p16 increases cell cycle length.
 
 `1. [XXX: ADD REFERENCE]`
