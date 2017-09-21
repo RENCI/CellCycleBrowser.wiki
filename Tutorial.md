@@ -18,13 +18,13 @@ Welcome to the Cell Cycle Browser tutorial. As you follow along the tutorial, yo
 
     This data set contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain two fluorescent reporters: 53BP1-mVenus and PCNA-mCherry. In the browser, each reporter occupies a separate track, which displays a particular feature of the reporter. The feature for a track is written in italics next to the reporter name (e.g. **PCNA**–_Count_). In this workspace, both PCNA and 53BP1 are represented by the feature “Count” **(XXX: This is not true for the current data)**, which indicates the number of PCNA or 53BP1 foci for each cell over time. Other features could include mean intensity or cell size.
 
-    Each track can be collapsed using the collapse button ![Collapse button]https://user-images.githubusercontent.com/289957/30700477-bbf4c7d6-9eb5-11e7-9307-b82d9db33a82.png). When a track is collapsed, the average time series remains visible.
+    Each track can be collapsed using the collapse button ![Collapse button](https://user-images.githubusercontent.com/289957/30701372-1a26b27c-9eb8-11e7-8d33-a9019c43774e.png). When a track is collapsed, the average time series remains visible.
 
 * Mouse over the shaded rectangles in the 53BP1-mVenus track to see raw values for the number of 53BP1 foci over time for an individual cell.
 
     ![Value tooltip](https://user-images.githubusercontent.com/289957/30700763-8850ae3a-9eb6-11e7-9085-ca0ad41b55dd.png)
 
-    **This dataset contains single-cell traces for two fluorescent reporters, PCNA and 53BP1, in retinal pigment epithelial cells. Each reporter occupies a separate track, which displays single-cell traces for a particular feature of a biosensor (e.g., number of 53BP1 foci, mean intensity of OCT4) XXX: This is redundant with text above**
+    `This dataset contains single-cell traces for two fluorescent reporters, PCNA and 53BP1, in retinal pigment epithelial cells. Each reporter occupies a separate track, which displays single-cell traces for a particular feature of a biosensor (e.g., number of 53BP1 foci, mean intensity of OCT4) XXX: This is redundant with text above`
 
 * Plot a time-series for 53BP1 foci for an individual cell by clicking the button next to a row of single-cell data.
 
