@@ -95,9 +95,9 @@ For certain datasets, we can also perform a virtual flow cytometry cell cycle an
 
 * Click on the phase-overlay button ![Show phases button](https://user-images.githubusercontent.com/289957/30704604-323e9dbc-9ec1-11e7-81e3-3f990ad1aa6a.png) to show phase information atop single-cell traces.
 
-    ![Phase overlay](https://user-images.githubusercontent.com/289957/30704915-115a2b6a-9ec2-11e7-90de-e87567b70cec.png)
+    ![Phase overlay](https://user-images.githubusercontent.com/289957/30705153-b0b2d2ac-9ec2-11e7-91f5-ef8b24978e7e.png)
 
-#Section II. Simulating and Perturbing the Cell Cycle
+# Section II. Simulating and Perturbing the Cell Cycle
 
 David, please explain map visualization. Each species digram mirrored, Interaction between species, etc. Click on phases changes tabs, etc. If highlight species, highlights same species in all phases, etc.
 
