@@ -47,27 +47,31 @@ Selected average traces for an entire track are shown with thicker lines, and tr
 
     It is often useful to align single-cell traces according to when the cell cycle begins or ends. The browser enables you to left align or right align the single cell traces.
 
-* Align single-cell traces to the end of the cell cycle using the right-align button ![Right align button](https://user-images.githubusercontent.com/289957/30702761-ce61b3ec-9ebb-11e7-9e97-235e2d040c65.png).
+* Align single-cell traces to the end of the cell cycle using the right-align button.
+
+    ![Right align button](https://user-images.githubusercontent.com/289957/30702925-49a01a76-9ebc-11e7-946c-c97f08bd7908.png)
 
     Notice that the dark gray values in the PCNA track representing the S/G2 transition are better aligned than when the traces were aligned to the beginning of the cell cycle. Note also that changing the alignment also updates the Time Series plot. 
 
-You can also stretch data so that all traces are aligned at both the beginning and end of the cell cycle. When the stretching option is selected, individual traces are warped and the time axis is replaced by a percentage axis.
+    You can also stretch data so that all traces are aligned at both the beginning and end of the cell cycle. When the stretching option is selected, individual traces are warped and the time axis is replaced by a percentage axis.
 
 * Stretch single-cell traces to a common time axis using the stretch-align button
+  
+    ![Stretch align button](https://user-images.githubusercontent.com/289957/30703034-958749b4-9ebc-11e7-81bf-ad9b28513bf4.png)
 
-[insert image of stretch-align button]
-
-Note that stretching the traces changes the x-axis from time units to % completion, since the time units have been distorted for individual cells.
+    Note that stretching the traces changes the x-axis from time units to % completion, since the time units have been distorted for individual cells.
 
 ## Growth Curve Analysis
 
-Let’s now examine the other analysis plot: the growth curve. It is calculated from the average cell cycle duration using the formula: . So, we would expect that cells with a shorter cell cycle duration would proliferate faster and show a steeper growth curve. Let’s now compare the cell cycle of RPE-1 cells to that of stem cells. You can load tracks for H9 human stem cells by selecting the dataset from the dropdown menu:
+Let’s now examine the other analysis plot: the Growth Curve. Growth curves for each dataset are calculated from the average cell cycle duration using the formula: `y = 2 ^ (t / duration)`. So we would expect that cells with a shorter cell cycle duration would proliferate faster and show a steeper growth curve. Let’s now compare the growth curve of RPE-1 cells to that of stem cells. 
 
-* Load the “H9 OCT4 Data” by selecting it from the Dataset dropdown menu.
+* Load the “H9 OCT4 Data” by selecting it from the dataset dropdown menu.
 
-Take a look at the Growth Curves plot in the Plot Panel. Note that there are now two curves: one for RPE cells and one for H9 stem cells. Growth curves are calculated based on the average cell cycle duration 
+    ![Dataset selection](https://user-images.githubusercontent.com/289957/30703987-43f9b4da-9ebf-11e7-9e00-5d674bc43abd.png)
 
-Note that the traces from RPE and H9 cells come from a separate data source. A data source constitutes a group of cells from a single live-cell experiment. Typically, these are cells imaged in the same well or a nearby well. Cells from the same data source may contain more than one biosensor and multiple features per biosensor. There is only one growth curve per data source. 
+    Take a look at the Growth Curves plot in the Plot Panel. Note that there are now two curves: one for RPE cells and one for H9 stem cells. Growth curves are calculated based on the average cell cycle duration 
+
+    Note that the traces from RPE and H9 cells come from a separate data source. A data source constitutes a group of cells from a single live-cell experiment. Typically, these are cells imaged in the same well or a nearby well. Cells from the same data source may contain more than one biosensor and multiple features per biosensor. There is only one growth curve per data source. 
 
 ## Cell Cycle Analysis (Phase Distributions)
 
