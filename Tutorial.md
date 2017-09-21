@@ -16,32 +16,34 @@ Welcome to the Cell Cycle Browser (CCB) tutorial. As you follow along the tutori
 
     ![Workspace selection](https://user-images.githubusercontent.com/289957/30700453-abe9154a-9eb5-11e7-9c05-6369faaee36d.png)
 
-    This dataset contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain separate fluorescent **reporters** for two biological **species** `XXX: Is this correct? I think we should introduce the term species here if you think it is appropriate`: **53BP1-mVenus** and **PCNA-mCherry**. In the Data Browser, each particular **feature** for a reporter `XXX: species?` occupies a separate **track**. The feature is written in italics next to the reporter name (e.g. **PCNA**–_Count_) in the track header. In this workspace, both PCNA and 53BP1 are represented by the feature “Count” **(XXX: This is not true for the current data)**, which indicates the number of PCNA or 53BP1 foci for each cell over time. Other features could include mean intensity or cell size.
+    This dataset contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain separate fluorescent **reporters** for two biological **species** `XXX: Is this correct? I think we should introduce the term species here if you think it is appropriate`: **53BP1-mVenus** and **PCNA-mCherry**. In the Data Browser, each particular **feature** for a reporter `XXX: species?` occupies a separate **track**. The feature is written in italics next to the reporter name (e.g. **PCNA**–_Count_) in the track header. In this workspace, both **PCNA** and **53BP1** are represented by the feature **Count** **(XXX: This is not true for the current data)**, which indicates the number of **PCNA** or **53BP1 foci** for each cell over time. Other features could include mean intensity or cell size.
 
-    Each track can be collapsed using the collapse button ![Collapse button](https://user-images.githubusercontent.com/289957/30701372-1a26b27c-9eb8-11e7-8d33-a9019c43774e.png). When a track is collapsed, the average time series remains visible.
+    Each track can be collapsed using the _Collapse track_ button ![Collapse button](https://user-images.githubusercontent.com/289957/30701372-1a26b27c-9eb8-11e7-8d33-a9019c43774e.png). When a track is collapsed, the average time series remains visible.
 
-* Mouse over the shaded rectangles in the 53BP1-mVenus track to see raw values for the number of 53BP1 foci over time for an individual cell.
+* Mouse over the shaded rectangles in the **53BP1-mVenus** track to see raw values for the number of **53BP1 foci** over time for an individual cell.
 
     ![Value tooltip](https://user-images.githubusercontent.com/289957/30700763-8850ae3a-9eb6-11e7-9085-ca0ad41b55dd.png)
 
-    `This dataset contains single-cell traces for two fluorescent reporters, PCNA and 53BP1, in retinal pigment epithelial cells. Each reporter occupies a separate track, which displays single-cell traces for a particular feature of a biosensor (e.g., number of 53BP1 foci, mean intensity of OCT4) XXX: This is redundant with text above`
+    `This dataset contains single-cell traces for two fluorescent reporters, **PCNA** and **53BP1**, in retinal pigment epithelial cells. Each reporter occupies a separate track, which displays single-cell traces for a particular feature of a biosensor (e.g., number of **53BP1 foci**, mean intensity of **OCT4**) XXX: This is redundant with text above`
 
-* Plot a time-series for 53BP1 foci for an individual cell by clicking the _Toggle time-series display_ button next to a row of single-cell data.
+* Plot a time-series for **53BP1 foci** for an individual cell by clicking the _Toggle time-series display_ button next to a row of single-cell data.
 
     ![Trace select](https://user-images.githubusercontent.com/289957/30701781-249e1faa-9eb9-11e7-9b65-2233f2516c63.png)
 
     Time-series for individual cells can be visualized in the **Time Series** plot in the Analysis Plots panel. 
-Selected average traces for an entire track are shown with thicker lines, and traces for individual cell traces are shown with thinner lines. Mouseover a particular time series to highlight that trace.
+Selected average traces for an entire track are shown with thicker lines, and traces for individual cell traces are shown with thinner lines. 
+
+* Mouseover a particular time series to highlight that trace.
 
     ![Time Series Plot](https://user-images.githubusercontent.com/289957/30702006-c2019164-9eb9-11e7-9b29-79b8efef3bd6.png)
 
-    Examine the traces for PCNA in the PCNA-mCherry track. Note that they have the same overall pattern: a stretch of light gray, followed by a stretch of gray intensity increasing to a dark peak, followed by another stretch of light gray. 
+    Examine the traces for **PCNA** in the **PCNA-mCherry** track. Note that they have the same overall pattern: a stretch of light gray, followed by a stretch of gray intensity increasing to a dark peak, followed by another stretch of light gray. 
 
     ![PCNA Trace](https://user-images.githubusercontent.com/289957/30702416-dce67cfa-9eba-11e7-9e4a-7063ee81ed4c.png)
 
-    This pattern corresponds to the cell cycle phases G1, S, and G2/M. Although the patterns are qualitatively similar, some traces show more intense gray values than other traces. It is often useful to rescale each trace individually so that the minimum and maximum gray values are the same. Such rescaling emphasizes the temporal behavior rather than the amplitude of the signals.
+    This pattern corresponds to the cell cycle phases **G1**, **S**, and **G2/M**. Although the patterns are qualitatively similar, some traces show more intense gray values than other traces. It is often useful to rescale each trace individually so that the minimum and maximum gray values are the same. Such rescaling emphasizes the temporal behavior rather than the amplitude of the signals.
 
-* Rescale the traces for PCNA by clicking on the _Rescale traces_ button ![Rescale traces button](https://user-images.githubusercontent.com/289957/30702599-5e6bc96a-9ebb-11e7-9ebd-4270bde38520.png).
+* Rescale the traces for **PCNA** by clicking on the _Rescale traces_ button ![Rescale traces button](https://user-images.githubusercontent.com/289957/30702599-5e6bc96a-9ebb-11e7-9ebd-4270bde38520.png).
 
     Note that the gray values show a greater dynamic range and that traces look more similar.
 
@@ -51,9 +53,9 @@ Selected average traces for an entire track are shown with thicker lines, and tr
 
     ![Align right button](https://user-images.githubusercontent.com/289957/30702925-49a01a76-9ebc-11e7-946c-c97f08bd7908.png)
 
-    Notice that the dark gray values in the PCNA track representing the S/G2 transition are better aligned than when the traces were aligned to the beginning of the cell cycle. Note also that changing the alignment also updates the Time Series plot. 
+    Notice that the dark gray values in the **PCNA** track representing the **S/G2** transition are better aligned than when the traces were aligned to the beginning of the cell cycle. Note also that changing the alignment also updates the Time Series plot. 
 
-    You can also stretch data so that all traces are aligned at both the beginning and end of the cell cycle. When the stretching option is selected, individual traces are warped and the time axis is replaced by a percentage axis.
+    You can also stretch data so that all traces are aligned at both the beginning and end of the cell cycle. 
 
 * Stretch single-cell traces to a common time axis using the _Stretch data_ button
   
@@ -63,27 +65,27 @@ Selected average traces for an entire track are shown with thicker lines, and tr
 
 ## Growth Curve Analysis
 
-Let’s now examine the other visible analysis plot: the **Growth Curve** plot. Growth curves for each dataset are calculated from the average cell cycle duration using the formula: `y = 2 ^ (t / duration)`. So we would expect that cells with a shorter cell cycle duration would proliferate faster and show a steeper growth curve. Let’s now compare the growth curve of RPE-1 cells to that of stem cells. 
+Let’s now examine the other visible analysis plot: the **Growth Curve** plot. Growth curves for each dataset are calculated from the average cell cycle duration using the formula: `y = 2 ^ (t / duration)`. So we would expect that cells with a shorter cell cycle duration would proliferate faster and show a steeper growth curve. Let’s now compare the growth curve of **RPE-1** cells to that of stem cells. 
 
-* Load **H9 OCT4 Data** by selecting it from the _Dataset_ dropdown menu.
+* Load the **H9 OCT4 Data** by selecting it from the _Datasets_ dropdown menu.
 
     ![Dataset selection](https://user-images.githubusercontent.com/289957/30703987-43f9b4da-9ebf-11e7-9e00-5d674bc43abd.png)
 
-    Take a look at the Growth Curves plot in the Plot Panel. Note that there are now two curves: one for RPE cells and one for H9 stem cells. 
+    Stars next to a dataset indicate datasets belonging to the current workspace. Take a look at the Growth Curve plot in the Analysis Plots panel. Note that there are now two curves: one for **RPE** cells and one for **H9** stem cells. 
 
     ![Growth curve plot](https://user-images.githubusercontent.com/289957/30704083-9225e570-9ebf-11e7-89f6-1f27e68bd570.png)
 
-    Note that the traces from RPE and H9 cells come from separate datasets, or sources. A data source constitutes a group of cells from a single live-cell experiment. Typically these are cells imaged in the same well or a nearby well. Cells from the same data source may contain more than one biosensor and multiple features per biosensor. There is only one growth curve per data source. 
+    Note that the traces from **RPE** and **H9** cells come from separate datasets, or sources. A data source constitutes a single live-cell experiment, or simulation. Typically cells from the same experiment are imaged in the same well or a nearby well. Cells from the same dataset may contain more than one biosensor and multiple features per biosensor. There is one growth curve per data source. 
 
 ## Cell Cycle Analysis (Phase Distributions)
 
 For certain datasets, we can also perform a virtual flow cytometry cell cycle analysis. If information about cell cycle phases is known for individual cells, we can construct a scatter plot of the steady-state distribution of a large number of cells.
 
-* Load the "FUCCI Live-Cell Data" by selecting it from the Dataset dropdown menu.
+* Load the **FUCCI Live-Cell Data** by selecting it from the _Datasets_ dropdown menu.
 
-    Note that there is phase information for this data track. This is because it is included in the dataset as a specific feature. Future versions of CCB may include the ability to impute phase locations based on single cell data.
+    Note that there is a phase track because phase information is included in the dataset as a specific feature. Future versions of the CCB may include the ability to estimate phase locations based on single cell data.
 
-    Examine the Cell Cycle Analysis plot. It is constructed from time-lapse traces of individual cells using the formula described by Toettcher et al [1].
+    Examine the **Cell Cycle Analysis** plot that is now visible. It is constructed from time-lapse traces of individual cells using the formula described by Toettcher et al [1].
 
     ![Cell cycle analysis plot](https://user-images.githubusercontent.com/289957/30704700-7a728738-9ec1-11e7-80b3-73697e7aba59.png)
 
@@ -91,17 +93,19 @@ For certain datasets, we can also perform a virtual flow cytometry cell cycle an
 
     As we shall see, phase information can also be inferred using a computational model of cell cycle progression. 
 
-    Since the phase information is available for the FUCCI Live-Cell Data, we can overlay phase status onto single cell traces.
+    Since the phase information is available for the **FUCCI Live-Cell Data**, we can overlay phase status onto single cell traces.
 
-* Click on the phase-overlay button ![Show phases button](https://user-images.githubusercontent.com/289957/30704604-323e9dbc-9ec1-11e7-81e3-3f990ad1aa6a.png) to show phase information atop single-cell traces.
+* Click on the _Show phase overlay_ button ![Show phases button](https://user-images.githubusercontent.com/289957/30704604-323e9dbc-9ec1-11e7-81e3-3f990ad1aa6a.png) to show phase information atop single-cell traces.
 
     ![Phase overlay](https://user-images.githubusercontent.com/289957/30705153-b0b2d2ac-9ec2-11e7-91f5-ef8b24978e7e.png)
+
+    `XXX: Also mention showing phase information in Time Series plot?`
 
 # Section II. Simulating and Perturbing the Cell Cycle
 
 The CCB enables you to simulate simulate cell cycle progression using computational models that describe both the relationships between molecular activities and how each molecule affects progression through each cell cycle phase.
 
-The map visualization in the left panel shows a representation of the model parameters. The model contains expression levels per species, species to phase interactions, and species to species interactions per phase. Each species is represented as a circular node, with size proportional to expression level (as a fold change compared to the initial value specified value in the model). The species are replicated for each phase, and links between species and between species and the transition lines between phases indicate the interaction between those entities, color-mapped from blue (inhibiting) through grey to red (promoting). 
+The **Map Visualization** in the left panel shows a representation of the current model parameters. A model contains **expression levels** per species, **species to phase interactions**, and **species to species interactions** per phase. Each species is represented as a circular node, with size proportional to expression level (as a fold change compared to the initial value specified value in the model). The species are replicated for each phase, and links between species and between species and the transition lines between phases indicate the interaction between those entities, color-mapped from blue (inhibiting) through grey to red (promoting). 
 
 ![Map visualization](https://user-images.githubusercontent.com/289957/30710732-851dedae-9ed4-11e7-821c-1a5d10475325.png)
 `XXX: Replace image when model is finalized`
@@ -111,50 +115,50 @@ The map visualization in the left panel shows a representation of the model para
     ![Map mouseover](https://user-images.githubusercontent.com/289957/30711045-7e98122e-9ed5-11e7-9753-36f84b811858.png)
 `XXX: Replace image when model is finalized`
 
-    Sliders below the map visualization enable model and simulation parameters. Click any phase in the map visualization to active the slider tabs for that phase (and vice versa). You can change models with the Model dropdown above the map visualization. Only one model can be loaded at a time. Stars next to the model indicate models belonging to the current workspace. Future versions of the CCB with enable users to compare multiple models and simulation runs at the same time.
+    Sliders below the Map Visualization enable the adjustment of model and simulation parameters. Click any phase in the Map Visualization to active the slider tabs for that phase (and vice versa). You can change models with the _Model_ dropdown above the Map Visualization. Only one model can be loaded at a time. Stars next to the model indicate models belonging to the current workspace. Future versions of the CCB will enable users to compare multiple models and simulation runs at the same time.
 
-* Run a model simulation by clicking the green Run simulation button. A red cancel button will appear to enable you to cancel the simulation. Any error messages will appear in a red box below the Run simulation button.
+* Run a model simulation by clicking the green _Run simulation_ button. A red _Cancel simulation_ button will also appear to enable you to stop the simulation. Any error messages will appear in a red box below the _Run simulation_ button.
 
     ![Run simulation button](https://user-images.githubusercontent.com/289957/30711565-26e743c2-9ed7-11e7-8ae4-fa2cf89f5bec.png)
 
-    Cell cycle progression is simulated for a number of individual cells, which can be adjusted using the Number of cells slider control:
+    Cell cycle progression is simulated for a number of individual cells, which can be adjusted using the _Number of cells_ slider.
 
     ![Number of cells slider](https://user-images.githubusercontent.com/289957/30711635-60906716-9ed7-11e7-922e-32b94b649e60.png)
 
-    The number of cells equals the number of instances of the Gillespie algorithm run. With large numbers of cells or particular parameter values, simulations can take a long time. You can cancel a simulation by clicking the red cancel button that appears after clicking the Run simulation button. Future versions may include the ability to watch the Gillespie algorithm progress through the cell cycle.
+    The number of cells equals the number of instances of the Gillespie algorithm to run. With large numbers of cells or particular parameter values, simulations can take a long time. You can cancel a simulation by clicking the red _Cancel simulation_ button that appears after clicking the _Run simulation_ button. Future versions may include the ability to visualize the Gillespie algorithm as it progresses through the cell cycle.
 
-    After the simulation completes, you will see 3 new tracks in the Data Browser panel. Note that the first track contains phase information. This is because simulations keep track of the phase of each cell and can indicate when a given cell transitions between phases. 
+    After the simulation completes you will see 3 new tracks in the Data Browser panel. Note that the first track contains phase information. This is because simulations keep track of the phase of each cell and can indicate when a given cell transitions between phases. 
 
-    Note that the simulation also produced a 53BP1 trace and a p16 trace. 53BP1 was also measured in the RPE-1 Cell Line Data, and can be directly compared to the simulation. p16 is a new species present in the model but not in the experimental data. It could be useful for predicting what the behavior of p16 might be if it were to be measured experimentally.
+    Note that the simulation also produced a **53BP1** trace and a **p16** trace. **53BP1** was also measured in the **RPE-1 Cell Line Data**, and can be directly compared to the simulation. **p16** is a new species present in the model but not in the experimental data. It could be useful for predicting what the behavior of **p16** might be if it were to be measured experimentally.
 
 ## Expression Levels
 
-Let's now change the expression level of one of the species in the model. You can think of this as over-expressing a particular protein. Notice that all species in this model--53BP1, PCNA, and p16--are shown at '1x' levels, as shows in the Expression levels sliders `XXX: Only 2 species in current RPE-1 model`. Although the absolute levels of each species differ, these represent the basal levels of each protein. Moving the expression level slider for a species to the right results in an fold increase in expression. Sliding to the left results in a fold reduction. Reducing the fold change far enough to the left results in complete elimination of the species. This action is equivalent to "knocking" out the species.
+Let's now change the expression level of one of the species in the model. You can think of this as over-expressing a particular protein. Notice that all species in this model--**53BP1**, **PCNA**, and **p16**--are shown at '1x' levels, as shows in the _Expression levels_ sliders `XXX: Only 2 species in current RPE-1 model`. Although the absolute levels of each species differ, these represent the basal levels of each protein. Moving the expression level slider for a species to the right results in an fold increase in expression. Sliding to the left results in a fold reduction. Reducing the fold change far enough to the left results in complete elimination of the species. This action is equivalent to "knocking" out the species.
 
-* Increase the level of DNA damage in the model by increasing the 53BP1 Expression level slider `XXX: Say by how much?`.
+* Increase the level of DNA damage in the model by increasing the **53BP1** _Expression levels_ slider `XXX: Say by how much?`.
 
-    Note that when you increase the expression of a species, its size increases in the map visualization. You may double-click on the small circle to return to the 1x value.
+    Note that when you increase the expression of a species, its size increases in the Map Visualization. You may double-click on the small circle to return to the 1x value.
 
-    Increasing the expression of 53BP1 is expected to lengthen the cell cycle, since 53BP1 negatively regulates the G1/S transition and the G2-M/G1 transition.
+    Increasing the expression of **53BP1** is expected to lengthen the cell cycle, since **53BP1** negatively regulates the **G1/S** transition and the **G2-M/G1** transition.
 
-* Click the Run simulation button to simulate the model again and determine the change in cell cycle duration.
+* Click the _Run simulation_ button to simulate the model again and determine the change in cell cycle duration.
 
     Examine the average cell cycle length for this simulation. Its duration should have increased.
 
 ## Species→Phase Interactions
 
-Other important parameters in the model are the effects of species on the transitions between phases. For example, expression of a strong cyclin dependent kinase inhibitor, such as p16, will slow progress through G1. Note that p16 shows a blue inhibitory connection to the G1/S transition in the map diagram `XXX: Discuss what the interaction parameters represent, e.g. rate equations exponents?`
+Other important parameters in the model are the effects of species on the transitions between phases. For example, expression of a strong cyclin dependent kinase inhibitor, such as **p16**, will slow progress through **G1**. Note that p16 shows a blue inhibitory connection to the **G1/S** transition in the map diagram `XXX: Discuss what the interaction parameters represent, e.g. rate equations exponents?`
 
-* Click the G2 phase in the map visualization. Note that this activates the G2 tab for the Species→phase interaction sliders. Now move the slider for 53BP1→G2 to the left, making this influence even more strongly negative `XXX: Say how much to slide?`. Simulate the model.
+* Click the **G2** phase in the Map Visualization. Note that this activates the **G2** tab for the _Species→phase interactions_ sliders. Now move the slider for **53BP1→G2** to the left, making this influence even more strongly negative `XXX: Say how much to slide?`. Simulate the model.
 
-    Notice that not only has the cell cycle lengthened, but that the duration of G2 specifically has increased. This may be seen in the simulation output tracks and the Cell Cycle Analysis plot. This effect could represent a stronger G2 checkpoint in the presence of DNA damage.
+    Notice that not only has the cell cycle lengthened, but that the duration of **G2** specifically has increased. This may be seen in the simulation output tracks and the Cell Cycle Analysis plot. This effect could represent a stronger **G2** checkpoint in the presence of DNA damage.
 
 ## Species→Species Interactions
 
 Another way to alter the model is to change the way that species interact with each other. These species→species interactions can change during the cell cycle, and are specified for each phase. 
 
-* Under Species→species interactions, click the G1 tab. Increase the 53BP1→p16 button from 1 to 2.
+* Under _Species→species interactions_, click the _G1_ tab. Increase the _53BP1→p16_ slider from 1 to 2.
 
-    This strengthens the interaction between DNA damage and p16 expression. So the same amount of damage lengthens the cell cycle duration by producing a more potent increase in p16 levels. Since p16 expression slows the G1/S transition, strengthening the interaction between 53BP1 and p16 increases cell cycle length.
+    This strengthens the interaction between DNA damage and **p16** expression. So the same amount of damage lengthens the cell cycle duration by producing a more potent increase in **p16** levels. Since **p16** expression slows the **G1/S** transition, strengthening the interaction between **53BP1** and **p16** increases cell cycle length.
 
 `1. [XXX: ADD REFERENCE]`
