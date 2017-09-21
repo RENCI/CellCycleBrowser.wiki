@@ -65,31 +65,33 @@ Selected average traces for an entire track are shown with thicker lines, and tr
 
 Let’s now examine the other analysis plot: the Growth Curve. Growth curves for each dataset are calculated from the average cell cycle duration using the formula: `y = 2 ^ (t / duration)`. So we would expect that cells with a shorter cell cycle duration would proliferate faster and show a steeper growth curve. Let’s now compare the growth curve of RPE-1 cells to that of stem cells. 
 
-* Load the “H9 OCT4 Data” by selecting it from the dataset dropdown menu.
+* Load the "H9 OCT4 Data" by selecting it from the Dataset dropdown menu.
 
     ![Dataset selection](https://user-images.githubusercontent.com/289957/30703987-43f9b4da-9ebf-11e7-9e00-5d674bc43abd.png)
 
-    Take a look at the Growth Curves plot in the Plot Panel. Note that there are now two curves: one for RPE cells and one for H9 stem cells. Growth curves are calculated based on the average cell cycle duration 
+    Take a look at the Growth Curves plot in the Plot Panel. Note that there are now two curves: one for RPE cells and one for H9 stem cells. 
 
-    Note that the traces from RPE and H9 cells come from a separate data source. A data source constitutes a group of cells from a single live-cell experiment. Typically, these are cells imaged in the same well or a nearby well. Cells from the same data source may contain more than one biosensor and multiple features per biosensor. There is only one growth curve per data source. 
+    ![Growth curve plot](https://user-images.githubusercontent.com/289957/30704083-9225e570-9ebf-11e7-89f6-1f27e68bd570.png)
+
+    Note that the traces from RPE and H9 cells come from separate datasets, or sources. A data source constitutes a group of cells from a single live-cell experiment. Typically these are cells imaged in the same well or a nearby well. Cells from the same data source may contain more than one biosensor and multiple features per biosensor. There is only one growth curve per data source. 
 
 ## Cell Cycle Analysis (Phase Distributions)
 
-For certain data sets, we can also perform a virtual cell cycle analysis by flow cytometry. If information about cell cycle phase is known for individual cells, we can construct a scatter plot of the steady-state distribution of a large number of cells.
+For certain datasets, we can also perform a virtual flow cytometry cell cycle analysis. If information about cell cycle phases is known for individual cells, we can construct a scatter plot of the steady-state distribution of a large number of cells.
 
-* Load the “FUCCI Live-Cell Data” by selecting it from the Dataset dropdown menu.
+* Load the "FUCCI Live-Cell Data" by selecting it from the Dataset dropdown menu.
 
-Note that there is phase information for this data track. This is because it has been added as a feature. Future versions of CCB may include the ability to impute phase locations based on single cell data.
+    Note that there is phase information for this data track. This is because it is included in the dataset as a specific feature. Future versions of CCB may include the ability to impute phase locations based on single cell data.
 
-Examine the cell cycle analysis plot. It is constructed from time-lapse traces of individual cells using the formula described in Toettcher et al.
+    Examine the Cell Cycle Analysis plot. It is constructed from time-lapse traces of individual cells using the formula described by Toettcher et al [1].
 
-Note cell cycle analysis only once per data source the contains phase information. Thus, time-series and growth curve analysis are shown for all data sets with single-cell traces, but phase information is only shown when it is known.
+    Note that a single cell cycle analysis is performed for each data source that contains phase information. Time-series and growth curves are shown for all data sets with single-cell traces, but phase information is only shown when it is available.
 
-As we shall see, phase information can also be inferred using a computational model of cell cycle progression. 
+    As we shall see, phase information can also be inferred using a computational model of cell cycle progression. 
 
-Since the phase information has been annoted, we can overlay phase status onto single cell traces:
+    Since the phase information is available for the FUCCI Live-Cell Data, we can overlay phase status onto single cell traces.
 
-* Click on the phase-overlay button to show phase information atop single-cell traces.
+* Click on the phase-overlay button to show phase information atop single-cell traces ![Show phases button](https://user-images.githubusercontent.com/289957/30704604-323e9dbc-9ec1-11e7-81e3-3f990ad1aa6a.png).
 
 #Section II. Simulating and Perturbing the Cell Cycle
 
@@ -143,4 +145,4 @@ Notice that not only has the cell cycle lengthened, but that the duration of G2 
 
 This strengthens the interaction between DNA damage and p16 expression. So the same amount of damage lengthens the cell cycle duration by producing a more potent increase in p16 levels. Since p16 expression slows the G1/S transition, strengthening the interaction between 53BP1 and p16 increases cell cycle length.
 
-
+`1. [XXX: ADD REFERENCE]`
