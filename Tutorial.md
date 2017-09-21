@@ -28,32 +28,28 @@ Welcome to the Cell Cycle Browser tutorial. As you follow along the tutorial, yo
 
 * Plot a time-series for 53BP1 foci for an individual cell by clicking the button next to a row of single-cell data.
 
-  [insert image of radio button]
+    ![Trace select](https://user-images.githubusercontent.com/289957/30701781-249e1faa-9eb9-11e7-9b65-2233f2516c63.png)
 
-  Time-series for individual cells can be visualized in the Time Series plot in the Plot Panel. 
-The average trace for an entire track is shown in bold. Traces for individual cells are shown in thin.
+    Time-series for individual cells can be visualized in the Time Series plot in the Plot Panel. 
+Selected average traces for an entire track are shown with thicker lines, and traces for individual cells are shown with thinner lines. Mouseover a particular time series trace to highlight that trace.
 
-  If you mouse over a particular time series trace, the browser displays...
+    ![Time Series Plot](https://user-images.githubusercontent.com/289957/30702006-c2019164-9eb9-11e7-9b29-79b8efef3bd6.png)
 
-Examine the traces for PCNA in the PCNA-mCherry track. Note that the have the same overall pattern: a stretch of light gray, followed by a stretch of increasing gray intensity, followed by another stretch of light gray.
+    Examine the traces for PCNA in the PCNA-mCherry track. Note that they have the same overall pattern: a stretch of light gray, followed by a stretch of increasing gray intensity to a dark peak, followed by another stretch of light gray. 
 
-[show example strip of PCNA]
+    ![PCNA Trace](https://user-images.githubusercontent.com/289957/30702416-dce67cfa-9eba-11e7-9e4a-7063ee81ed4c.png)
 
-This pattern corresponds to the cell cycle phases G1, S, and G2/M. Although the patterns are qualitatively similar, some traces show more intense gray values than other traces. It is often useful to rescale all the traces so that the minimum and maximum gray values are the same. Such rescaling emphasizes the temporal behavior rather than the amplitude of the signals.
+    This pattern corresponds to the cell cycle phases G1, S, and G2/M. Although the patterns are qualitatively similar, some traces show more intense gray values than other traces. It is often useful to rescale all the traces so that the minimum and maximum gray values are the same. Such rescaling emphasizes the temporal behavior rather than the amplitude of the signals.
 
-* Rescale the traces for PCNA by clicking on the rescale button.
+* Rescale the traces for PCNA by clicking on the rescale button ![Rescale traces button](https://user-images.githubusercontent.com/289957/30702599-5e6bc96a-9ebb-11e7-9ebd-4270bde38520.png).
 
-[insert image of radio button]
+    Note that the gray values show a greater dynamic range and that traces look more similar.
 
-Note that the gray values show a greater dynamic range and that traces look more similar.
+    It is often useful to align single-cell traces according to when the cell cycle begins or ends. The browser enables you to left align or right align the single cell traces.
 
-It is often useful to align single-cell traces according to when the cell cycle begins or ends. The browser allows you to left align or right align the single cell traces.
+* Align single-cell traces to the end of the cell cycle using the right-align button ![Right align button](https://user-images.githubusercontent.com/289957/30702761-ce61b3ec-9ebb-11e7-9e97-235e2d040c65.png).
 
-* Align single-cell traces to the end of the cell cycle using the right-align button
-
-[insert image of right-align button]
-
-Notice that the dark gray values in the PCNA track representing the S/G2 transition are better aligned than when the traces were aligned to the beginning of the cell cycle. Note also that changing the alignment also updates the Time Series plot. 
+    Notice that the dark gray values in the PCNA track representing the S/G2 transition are better aligned than when the traces were aligned to the beginning of the cell cycle. Note also that changing the alignment also updates the Time Series plot. 
 
 You can also stretch data so that all traces are aligned at both the beginning and end of the cell cycle. When the stretching option is selected, individual traces are warped and the time axis is replaced by a percentage axis.
 
