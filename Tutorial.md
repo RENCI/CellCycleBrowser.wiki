@@ -99,6 +99,12 @@ For certain datasets, we can also perform a virtual flow cytometry cell cycle an
 
 # Section II. Simulating and Perturbing the Cell Cycle
 
+The CCB enables you to simulate simulate cell cycle progression using computational models that describe both the relationships between molecular activities and how each molecule affects progression through each cell cycle phase.
+
+The left panel shows a visualization of the model parameters. The model contains expression levels per species, species to phase interactions, and species to species interactions per phase. Each species is represented as a circular node, with size proportional to expression level (as a fold change compared to the initial value specified value in the model). The species are replicated for each phase, and links between species and between species and the transitions between phases indicate the interaction between those entities, color-mapped from blue (inhibiting) through grey to red (promoting). 
+
+![Map visualization](https://user-images.githubusercontent.com/289957/30710732-851dedae-9ed4-11e7-821c-1a5d10475325.png)
+
 David, please explain map visualization. Each species digram mirrored, Interaction between species, etc. Click on phases changes tabs, etc. If highlight species, highlights same species in all phases, etc.
 
 Can only load one model
@@ -121,7 +127,7 @@ After the simulation completes, you will see 3 new tracks in the track panel. No
 
 Note that the simulation also produced a 53BP1 trace and a p16 trace. 53BP1 was also measured in the data set, and can be directly compared to the simulation. p16 is a new species present in the model but not in the experimental data. It could be useful for predicting what the behavior of p16 might be if it were to be measured experimentally.
 
-##Expression Levels
+## Expression Levels
 
 Let's now change the expression levels of one of the species in the model. You can think of this as over-expressing a particular protein. Notice that all species in this model--53BP1, PCNA, and p16--are shown at '1x' levels. Although the absolute levels of each species differ, these represent the basal levels of each protein. Sliding the button for a species to the right induces an increase fold change in expression. Sliding to the left shows a fold reduction in that specieis level. Reducing the fold change far enough to the left results in complete elimination of the species. This action is equivalent to "knocking" out the species.
 
@@ -135,7 +141,7 @@ Increasing the expression of 53BP1 is expected to lengthen the cell cycle, since
 
 Examine the average cell cycle length for this simulation. It has increased from XX to YY hours.
 
-##Species-Phase Interactions
+## Species-Phase Interactions
 
 Another important parameter in the model is the effect of a species on the transition between phases. For example, expression of a strong cyclin dependent kinase inhibitor, such as p16, will slow progress through G1. Note that p16 shows a blue inhibitory connection to the G1/S transition in the map diagram.
 
@@ -143,7 +149,7 @@ Another important parameter in the model is the effect of a species on the trans
 
 Notice that not only has the cell cycle lengthened, but that the duration of G2 specifically has increased. This may be seen in the cell cycle analysis plot. This could represent a stronger G2 checkpoint in the presence of DNA damage.
 
-##Another way to alter the model is to change the way that species interact with each other. For example, 
+## Another way to alter the model is to change the way that species interact with each other. For example, 
 
 * Under Species->Species interactions, click the G1 tab. Increase the 53BP1->p16 button from 1 to 2.
 
