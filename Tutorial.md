@@ -5,18 +5,18 @@ Welcome to the Cell Cycle Browser (CCB) tutorial. As you follow along the tutori
 * Navigate your browser to https://cellcycle.renci.org.
 
   The CCB is divided into four panels:
-  * The Data Selection panel, stretching across the top of the browser, allows you to select a workspace consisting of a collection of live-cell datasets and cell-cycle models. You can also add/remove live-cell datasets, switch between models, and choose analysis plots to display.  
-  * The Data Browser panel, in the center, displays one or more tracks of single-cell data and/or model simulation output. Time-series traces from individual cells are represented as a heat map in which the intensity of signal is denoted by a change in color (white: low, black: high).
-  * The Model panel, on the left-hand side, displays a graphical representation of the cell cycle based on a computational model, along with controls to adjust the model, updating the visualization.
-  * The Analysis Plots panel, on the right-hand site, displays different analysis plots that provide additional information about the experimental and simulated data.
+  * The **Data Selection** panel, stretching across the top of the browser, allows you to select a workspace consisting of a collection of live-cell datasets and cell-cycle models. You can also add/remove live-cell datasets, switch between models, and choose analysis plots to display.  
+  * The **Data Browser** panel, in the center, displays one or more tracks of single-cell data and/or model simulation output. Time-series traces from individual cells are represented as a heat map in which the intensity of signal is denoted by a change in color (white: low, black: high).
+  * The **Model** panel, on the left-hand side, displays a graphical representation of the cell cycle based on a computational model, along with controls to adjust the model, updating the visualization.
+  * The **Analysis Plots** panel, on the right-hand site, displays different analysis plots that provide additional information about the experimental and simulated data.
 
 ## Time-Series Analysis
 
-* Load the “RPE-1 Demo Workspace” by selecting it from the Workspace dropdown menu.
+* Load the **RPE-1 Demo Workspace** by selecting it from the _Workspace_ dropdown menu.
 
     ![Workspace selection](https://user-images.githubusercontent.com/289957/30700453-abe9154a-9eb5-11e7-9c05-6369faaee36d.png)
 
-    This data set contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain two fluorescent reporters: 53BP1-mVenus and PCNA-mCherry. In the browser, each reporter occupies a separate track, which displays a particular feature of the reporter. The feature for a track is written in italics next to the reporter name (e.g. **PCNA**–_Count_). In this workspace, both PCNA and 53BP1 are represented by the feature “Count” **(XXX: This is not true for the current data)**, which indicates the number of PCNA or 53BP1 foci for each cell over time. Other features could include mean intensity or cell size.
+    This dataset contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain separate fluorescent **reporters **for two biological **species **`XXX: Is this correct? I think we should introduce the term species here if you think it is appropriate`: **53BP1-mVenus** and **PCNA-mCherry**. In the Data Browser, each particular **feature** for a reporter `XXX: species?` occupies a separate **track**. The feature is written in italics next to the reporter name (e.g. **PCNA**–_Count_) in the track header. In this workspace, both PCNA and 53BP1 are represented by the feature “Count” **(XXX: This is not true for the current data)**, which indicates the number of PCNA or 53BP1 foci for each cell over time. Other features could include mean intensity or cell size.
 
     Each track can be collapsed using the collapse button ![Collapse button](https://user-images.githubusercontent.com/289957/30701372-1a26b27c-9eb8-11e7-8d33-a9019c43774e.png). When a track is collapsed, the average time series remains visible.
 
@@ -26,36 +26,36 @@ Welcome to the Cell Cycle Browser (CCB) tutorial. As you follow along the tutori
 
     `This dataset contains single-cell traces for two fluorescent reporters, PCNA and 53BP1, in retinal pigment epithelial cells. Each reporter occupies a separate track, which displays single-cell traces for a particular feature of a biosensor (e.g., number of 53BP1 foci, mean intensity of OCT4) XXX: This is redundant with text above`
 
-* Plot a time-series for 53BP1 foci for an individual cell by clicking the button next to a row of single-cell data.
+* Plot a time-series for 53BP1 foci for an individual cell by clicking the _Toggle time-series display_ button next to a row of single-cell data.
 
     ![Trace select](https://user-images.githubusercontent.com/289957/30701781-249e1faa-9eb9-11e7-9b65-2233f2516c63.png)
 
-    Time-series for individual cells can be visualized in the Time Series plot in the Plot Panel. 
-Selected average traces for an entire track are shown with thicker lines, and traces for individual cells are shown with thinner lines. Mouseover a particular time series trace to highlight that trace.
+    Time-series for individual cells can be visualized in the **Time Series** plot in the Analysis Plots panel. 
+Selected average traces for an entire track are shown with thicker lines, and traces for individual cell traces are shown with thinner lines. Mouseover a particular time series to highlight that trace.
 
     ![Time Series Plot](https://user-images.githubusercontent.com/289957/30702006-c2019164-9eb9-11e7-9b29-79b8efef3bd6.png)
 
-    Examine the traces for PCNA in the PCNA-mCherry track. Note that they have the same overall pattern: a stretch of light gray, followed by a stretch of increasing gray intensity to a dark peak, followed by another stretch of light gray. 
+    Examine the traces for PCNA in the PCNA-mCherry track. Note that they have the same overall pattern: a stretch of light gray, followed by a stretch of gray intensity increasing to a dark peak, followed by another stretch of light gray. 
 
     ![PCNA Trace](https://user-images.githubusercontent.com/289957/30702416-dce67cfa-9eba-11e7-9e4a-7063ee81ed4c.png)
 
-    This pattern corresponds to the cell cycle phases G1, S, and G2/M. Although the patterns are qualitatively similar, some traces show more intense gray values than other traces. It is often useful to rescale all the traces so that the minimum and maximum gray values are the same. Such rescaling emphasizes the temporal behavior rather than the amplitude of the signals.
+    This pattern corresponds to the cell cycle phases G1, S, and G2/M. Although the patterns are qualitatively similar, some traces show more intense gray values than other traces. It is often useful to rescale each trace individually so that the minimum and maximum gray values are the same. Such rescaling emphasizes the temporal behavior rather than the amplitude of the signals.
 
-* Rescale the traces for PCNA by clicking on the rescale button ![Rescale traces button](https://user-images.githubusercontent.com/289957/30702599-5e6bc96a-9ebb-11e7-9ebd-4270bde38520.png).
+* Rescale the traces for PCNA by clicking on the _Rescale traces_ button ![Rescale traces button](https://user-images.githubusercontent.com/289957/30702599-5e6bc96a-9ebb-11e7-9ebd-4270bde38520.png).
 
     Note that the gray values show a greater dynamic range and that traces look more similar.
 
-    It is often useful to align single-cell traces according to when the cell cycle begins or ends. The browser enables you to left align or right align the single cell traces.
+    It is often useful to align single-cell traces according to when the cell cycle begins or ends. The Data Browser enables you to left align or right align the single cell traces.
 
-* Align single-cell traces to the end of the cell cycle using the right-align button.
+* Align single-cell traces to the end of the cell cycle using the _Align right_ button.
 
-    ![Right align button](https://user-images.githubusercontent.com/289957/30702925-49a01a76-9ebc-11e7-946c-c97f08bd7908.png)
+    ![Align right button](https://user-images.githubusercontent.com/289957/30702925-49a01a76-9ebc-11e7-946c-c97f08bd7908.png)
 
     Notice that the dark gray values in the PCNA track representing the S/G2 transition are better aligned than when the traces were aligned to the beginning of the cell cycle. Note also that changing the alignment also updates the Time Series plot. 
 
     You can also stretch data so that all traces are aligned at both the beginning and end of the cell cycle. When the stretching option is selected, individual traces are warped and the time axis is replaced by a percentage axis.
 
-* Stretch single-cell traces to a common time axis using the stretch-align button
+* Stretch single-cell traces to a common time axis using the _Stretch data_ button
   
     ![Stretch align button](https://user-images.githubusercontent.com/289957/30703034-958749b4-9ebc-11e7-81bf-ad9b28513bf4.png)
 
@@ -87,7 +87,7 @@ For certain datasets, we can also perform a virtual flow cytometry cell cycle an
 
     ![Cell cycle analysis plot](https://user-images.githubusercontent.com/289957/30704700-7a728738-9ec1-11e7-80b3-73697e7aba59.png)
 
-    Note that a single cell cycle analysis is performed for each data source that contains phase information. Time-series and growth curves are shown for all data sets with single-cell traces, but phase information is only shown when it is available.
+    Note that a single cell cycle analysis is performed for each data source that contains phase information. Time-series and growth curves are shown for all datasets with single-cell traces, but phase information is only shown when it is available.
 
     As we shall see, phase information can also be inferred using a computational model of cell cycle progression. 
 
