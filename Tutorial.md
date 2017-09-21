@@ -160,5 +160,3 @@ Another way to alter the model is to change the way that species interact with e
 * Under _Species→species interactions_, click the _G1_ tab. Increase the _53BP1→p16_ slider from 1 to 2.
 
     This strengthens the interaction between DNA damage and **p16** expression. So the same amount of damage lengthens the cell cycle duration by producing a more potent increase in **p16** levels. Since **p16** expression slows the **G1/S** transition, strengthening the interaction between **53BP1** and **p16** increases cell cycle length.
-
-`1. [XXX: ADD REFERENCE]`
