@@ -105,6 +105,10 @@ The left panel shows a visualization of the model parameters. The model contains
 
 ![Map visualization](https://user-images.githubusercontent.com/289957/30710732-851dedae-9ed4-11e7-821c-1a5d10475325.png)
 
+* Mouseover any species to highlight all interactions with that species, mouseover any link to show all interactions between those species (or that species and all phases), and mouseover any transition line to show all interactions with any phase.
+
+![Map mouseover](https://user-images.githubusercontent.com/289957/30711045-7e98122e-9ed5-11e7-9753-36f84b811858.png)
+
 David, please explain map visualization. Each species digram mirrored, Interaction between species, etc. Click on phases changes tabs, etc. If highlight species, highlights same species in all phases, etc.
 
 Can only load one model
