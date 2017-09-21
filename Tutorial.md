@@ -1,10 +1,10 @@
-Welcome to the Cell Cycle Browser tutorial. As you follow along the tutorial, you can check out the [Glossary](glossary) of terms if you encounter terms you don't understand. The bullet points provide a quick-start to the tutorial. The text below each bullet point provides more in-depth information for understanding the finer features of the browser.
+Welcome to the Cell Cycle Browser (CCB) tutorial. As you follow along the tutorial, you can check out the [Glossary](glossary) if you encounter terms you don't understand. The bullet points provide a quick-start to the tutorial. The text below each bullet point provides more in-depth information for understanding the finer features of the browser.
 
 # Section I: Visualizing the Cell Cycle
 
 * Navigate your browser to https://cellcycle.renci.org.
 
-  The Browser is divided into four panels:
+  The CCB is divided into four panels:
   * The Data Selection panel, stretching across the top of the browser, allows you to select a workspace consisting of a collection of live-cell datasets and cell-cycle models. You can also add/remove live-cell datasets, switch between models, and choose analysis plots to display.  
   * The Data Browser panel, in the center, displays one or more tracks of single-cell data and/or model simulation output. Time-series traces from individual cells are represented as a heat map in which the intensity of signal is denoted by a change in color (white: low, black: high).
   * The Model panel, on the left-hand side, displays a graphical representation of the cell cycle based on a computational model, along with controls to adjust the model, updating the visualization.
@@ -104,10 +104,12 @@ The CCB enables you to simulate simulate cell cycle progression using computatio
 The map visualization in the left panel shows a representation of the model parameters. The model contains expression levels per species, species to phase interactions, and species to species interactions per phase. Each species is represented as a circular node, with size proportional to expression level (as a fold change compared to the initial value specified value in the model). The species are replicated for each phase, and links between species and between species and the transition lines between phases indicate the interaction between those entities, color-mapped from blue (inhibiting) through grey to red (promoting). 
 
 ![Map visualization](https://user-images.githubusercontent.com/289957/30710732-851dedae-9ed4-11e7-821c-1a5d10475325.png)
+`XXX: Replace image when model is finalized`
 
 * Mouseover any species to highlight all interactions with that species, mouseover any link to show all interactions between those species (or that species and all phases), and mouseover any transition line to show all interactions with any phase.
 
     ![Map mouseover](https://user-images.githubusercontent.com/289957/30711045-7e98122e-9ed5-11e7-9753-36f84b811858.png)
+`XXX: Replace image when model is finalized`
 
     Sliders below the map visualization enable model and simulation parameters. Click any phase in the map visualization to active the slider tabs for that phase (and vice versa). You can change models with the Model dropdown above the map visualization. Only one model can be loaded at a time. Stars next to the model indicate models belonging to the current workspace. Future versions of the CCB with enable users to compare multiple models and simulation runs at the same time.
 
@@ -123,11 +125,11 @@ The map visualization in the left panel shows a representation of the model para
 
     After the simulation completes, you will see 3 new tracks in the Data Browser panel. Note that the first track contains phase information. This is because simulations keep track of the phase of each cell and can indicate when a given cell transitions between phases. 
 
-    Note that the simulation also produced a 53BP1 trace and a p16 trace. 53BP1 was also measured in the RPE-1 Cell Line Data, and can be directly compared to the simulation. p16 is a new species present in the model but not in the experimental data. It could be useful for predicting what the behavior of p16 might be if it were to be measured experimentally. `XXX: Is it worth explaining why there are three species in the model, but only two in the simulation output???`
+    Note that the simulation also produced a 53BP1 trace and a p16 trace. 53BP1 was also measured in the RPE-1 Cell Line Data, and can be directly compared to the simulation. p16 is a new species present in the model but not in the experimental data. It could be useful for predicting what the behavior of p16 might be if it were to be measured experimentally.
 
 ## Expression Levels
 
-Let's now change the expression level of one of the species in the model. You can think of this as over-expressing a particular protein. Notice that all species in this model--53BP1, PCNA, and p16--are shown at '1x' levels, as shows in the Expression levels sliders. Although the absolute levels of each species differ, these represent the basal levels of each protein. Moving the expression level slider for a species to the right results in an fold increase in expression. Sliding to the left results in a fold reduction. Reducing the fold change far enough to the left results in complete elimination of the species. This action is equivalent to "knocking" out the species.
+Let's now change the expression level of one of the species in the model. You can think of this as over-expressing a particular protein. Notice that all species in this model--53BP1, PCNA, and p16--are shown at '1x' levels, as shows in the Expression levels sliders `XXX: Only 2 species in current RPE-1 model`. Although the absolute levels of each species differ, these represent the basal levels of each protein. Moving the expression level slider for a species to the right results in an fold increase in expression. Sliding to the left results in a fold reduction. Reducing the fold change far enough to the left results in complete elimination of the species. This action is equivalent to "knocking" out the species.
 
 * Increase the level of DNA damage in the model by increasing the 53BP1 Expression level slider `XXX: Say by how much?`.
 
@@ -141,7 +143,7 @@ Let's now change the expression level of one of the species in the model. You ca
 
 ## Species→Phase Interactions
 
-Other important parameters in the model are the effects of species on the transitions between phases. For example, expression of a strong cyclin dependent kinase inhibitor, such as p16, will slow progress through G1. Note that p16 shows a blue inhibitory connection to the G1/S transition in the map diagram `XXX: Note that in the current version of the RPE-1 model this is not the case`. `XXX: Discuss what the interaction parameters represent, e.g. rate equations exponents?`
+Other important parameters in the model are the effects of species on the transitions between phases. For example, expression of a strong cyclin dependent kinase inhibitor, such as p16, will slow progress through G1. Note that p16 shows a blue inhibitory connection to the G1/S transition in the map diagram `XXX: Discuss what the interaction parameters represent, e.g. rate equations exponents?`
 
 * Click the G2 phase in the map visualization. Note that this activates the G2 tab for the Species→phase interaction sliders. Now move the slider for 53BP1→G2 to the left, making this influence even more strongly negative `XXX: Say how much to slide?`. Simulate the model.
 
@@ -153,6 +155,6 @@ Another way to alter the model is to change the way that species interact with e
 
 * Under Species→species interactions, click the G1 tab. Increase the 53BP1→p16 button from 1 to 2.
 
-    This strengthens the interaction between DNA damage and p16 expression. So the same amount of damage lengthens the cell cycle duration by producing a more potent increase in p16 levels. Since p16 expression slows the G1/S transition `XXX: Again, not in the current RPE-1 model`, strengthening the interaction between 53BP1 and p16 increases cell cycle length.
+    This strengthens the interaction between DNA damage and p16 expression. So the same amount of damage lengthens the cell cycle duration by producing a more potent increase in p16 levels. Since p16 expression slows the G1/S transition, strengthening the interaction between 53BP1 and p16 increases cell cycle length.
 
 `1. [XXX: ADD REFERENCE]`
