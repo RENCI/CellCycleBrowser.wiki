@@ -85,13 +85,17 @@ For certain datasets, we can also perform a virtual flow cytometry cell cycle an
 
     Examine the Cell Cycle Analysis plot. It is constructed from time-lapse traces of individual cells using the formula described by Toettcher et al [1].
 
+    ![Cell cycle analysis plot](https://user-images.githubusercontent.com/289957/30704700-7a728738-9ec1-11e7-80b3-73697e7aba59.png)
+
     Note that a single cell cycle analysis is performed for each data source that contains phase information. Time-series and growth curves are shown for all data sets with single-cell traces, but phase information is only shown when it is available.
 
     As we shall see, phase information can also be inferred using a computational model of cell cycle progression. 
 
     Since the phase information is available for the FUCCI Live-Cell Data, we can overlay phase status onto single cell traces.
 
-* Click on the phase-overlay button to show phase information atop single-cell traces ![Show phases button](https://user-images.githubusercontent.com/289957/30704604-323e9dbc-9ec1-11e7-81e3-3f990ad1aa6a.png).
+* Click on the phase-overlay button ![Show phases button](https://user-images.githubusercontent.com/289957/30704604-323e9dbc-9ec1-11e7-81e3-3f990ad1aa6a.png) to show phase information atop single-cell traces.
+
+    ![Phase overlay](https://user-images.githubusercontent.com/289957/30704915-115a2b6a-9ec2-11e7-90de-e87567b70cec.png)
 
 #Section II. Simulating and Perturbing the Cell Cycle
 
