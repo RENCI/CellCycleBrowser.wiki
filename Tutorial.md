@@ -16,7 +16,7 @@ Welcome to the Cell Cycle Browser (CCB) tutorial. As you follow along the tutori
 
     ![Workspace selection](https://user-images.githubusercontent.com/289957/30700453-abe9154a-9eb5-11e7-9c05-6369faaee36d.png)
 
-    This dataset contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain separate fluorescent **reporters **for two biological **species **`XXX: Is this correct? I think we should introduce the term species here if you think it is appropriate`: **53BP1-mVenus** and **PCNA-mCherry**. In the Data Browser, each particular **feature** for a reporter `XXX: species?` occupies a separate **track**. The feature is written in italics next to the reporter name (e.g. **PCNA**–_Count_) in the track header. In this workspace, both PCNA and 53BP1 are represented by the feature “Count” **(XXX: This is not true for the current data)**, which indicates the number of PCNA or 53BP1 foci for each cell over time. Other features could include mean intensity or cell size.
+    This dataset contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain separate fluorescent **reporters** for two biological **species** `XXX: Is this correct? I think we should introduce the term species here if you think it is appropriate`: **53BP1-mVenus** and **PCNA-mCherry**. In the Data Browser, each particular **feature** for a reporter `XXX: species?` occupies a separate **track**. The feature is written in italics next to the reporter name (e.g. **PCNA**–_Count_) in the track header. In this workspace, both PCNA and 53BP1 are represented by the feature “Count” **(XXX: This is not true for the current data)**, which indicates the number of PCNA or 53BP1 foci for each cell over time. Other features could include mean intensity or cell size.
 
     Each track can be collapsed using the collapse button ![Collapse button](https://user-images.githubusercontent.com/289957/30701372-1a26b27c-9eb8-11e7-8d33-a9019c43774e.png). When a track is collapsed, the average time series remains visible.
 
@@ -63,9 +63,9 @@ Selected average traces for an entire track are shown with thicker lines, and tr
 
 ## Growth Curve Analysis
 
-Let’s now examine the other analysis plot: the Growth Curve. Growth curves for each dataset are calculated from the average cell cycle duration using the formula: `y = 2 ^ (t / duration)`. So we would expect that cells with a shorter cell cycle duration would proliferate faster and show a steeper growth curve. Let’s now compare the growth curve of RPE-1 cells to that of stem cells. 
+Let’s now examine the other visible analysis plot: the **Growth Curve** plot. Growth curves for each dataset are calculated from the average cell cycle duration using the formula: `y = 2 ^ (t / duration)`. So we would expect that cells with a shorter cell cycle duration would proliferate faster and show a steeper growth curve. Let’s now compare the growth curve of RPE-1 cells to that of stem cells. 
 
-* Load the "H9 OCT4 Data" by selecting it from the Dataset dropdown menu.
+* Load **H9 OCT4 Data** by selecting it from the _Dataset_ dropdown menu.
 
     ![Dataset selection](https://user-images.githubusercontent.com/289957/30703987-43f9b4da-9ebf-11e7-9e00-5d674bc43abd.png)
 
