@@ -1,7 +1,6 @@
 Glossary of Terms
 
-* **Cell Cycle**
-
+* **Cell Cycle:**
 The process by which cells replicate their DNA to form two daughter cells. The cell cycle is central to nearly every facet of the life sciences.
 
 * **Dataset:**
