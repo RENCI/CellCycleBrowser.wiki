@@ -15,6 +15,12 @@ A specific metric extracted from live-cell imaging experiments, e.g. Count, Inte
 * **Source:**
 A data source is either an experimental dataset, or a simulation. Each data source contain temporal information about molecular activity for a set of species across multiple cells.
 
+* **Track:**
+In the Data Browser, a track is a collection of individual cell traces, and the average trace, of a single feature for a single species.
+
+* **Trace:**
+A trace is a temporal sequence of molecular activity for a single cell, described by a single feature for a single species.
+
 * **Model:**
 A set of parameters indicating a) the expression levels of each species, b) any interactions between these species and each phase in the cell cycle, and c) any interactions between species for each phase in the cell cycle. A model can be simulated, producing a set of time sequences of molecular activities for a number of virtual simulated cells.
 
