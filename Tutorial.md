@@ -97,11 +97,11 @@ For certain datasets, we can also perform a virtual flow cytometry cell cycle an
 
     ![Phase overlay](https://user-images.githubusercontent.com/289957/30705153-b0b2d2ac-9ec2-11e7-91f5-ef8b24978e7e.png)
 
-    `XXX: Also mention showing phase information in Time Series plot?`
+    `XXX: Also mention showing phase information in Time Series plot? - I don't see phase information being shown in Time Series plot`
 
 # Section II. Simulating and Perturbing the Cell Cycle
 
-The CCB enables you to simulate simulate cell cycle progression using computational models that describe both the relationships between molecular activities and how each molecule affects progression through each cell cycle phase.
+The CCB enables you to simulate cell cycle progression using computational models that describe both the relationships between molecular activities and how each molecule affects progression through each cell cycle phase.
 
 The **Map Visualization** in the left panel shows a representation of the current model parameters. A model contains **expression levels** per species, **species to phase interactions**, and **species to species interactions** per phase. Each species is represented as a circular node, with size proportional to expression level (as a fold change compared to the initial value specified value in the model). The species are replicated for each phase, and links between species and between species and the transition lines between phases indicate the interaction between those entities, color-mapped from blue (inhibiting) through grey to red (promoting). 
 
