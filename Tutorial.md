@@ -123,7 +123,7 @@ The **Map Visualization** in the left panel shows a representation of the curren
 
     ![Number of cells slider](https://user-images.githubusercontent.com/289957/30711635-60906716-9ed7-11e7-922e-32b94b649e60.png)
 
-    The number of cells equals the number of instances of the Gillespie algorithm to run. With large number of cells or particular parameter values, simulations can take a long time. You can cancel a simulation by clicking the red _Cancel simulation_ button that appears after clicking the _Run simulation_ button. Future versions may include the ability to visualize the Gillespie algorithm as it progresses through the cell cycle.
+    The number of cells equals the number of instances of the Gillespie algorithm to run. With large number of cells or particular parameter values, simulations can take a long time. You can cancel a simulation by clicking the red _Cancel simulation_ button that appears after clicking the _Run simulation_ button. Future versions may include the ability to visualize the progression of running Gillespie algorithm as it progresses through the cell cycle.
 
     After the simulation completes you will see 3 new tracks in the Data Browser panel. Note that the first track contains phase information. This is because simulations keep track of the phase of each cell and can indicate when a given cell transitions between phases. 
 
