@@ -1,4 +1,4 @@
-Welcome to the Cell Cycle Browser (CCB) tutorial. As you follow along the tutorial, you can check out the [Glossary](glossary) if you encounter terms you don't understand. The bullet points provide a quick-start to the tutorial. The text below each bullet point provides more in-depth information for understanding the finer features of the browser.
+Welcome to the Cell Cycle Browser (CCB) tutorial. As you follow along the tutorial, you can check out the [Glossary](glossary) if you encounter terms you don't understand. The bullet points provide a quick-start to the tutorial. The text between each bullet point provides more in-depth information for understanding the finer features of the browser.
 
 # Section I: Visualizing the Cell Cycle
 
@@ -16,22 +16,22 @@ Welcome to the Cell Cycle Browser (CCB) tutorial. As you follow along the tutori
 
     ![Workspace selection](https://user-images.githubusercontent.com/289957/30700453-abe9154a-9eb5-11e7-9c05-6369faaee36d.png)
 
-    This dataset contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain separate fluorescent biosensors for two biological species: **53BP1-mVenus** and **PCNA-mCherry**. We use the term **Species** to refer to a distinct pool of molecules that have either been measured (e.g., **53BP1-mVenus** levels acquired by live imaging) or simulated by a computational model (e.g., 53BP1 produced through model simulation). In the Data Browser, each image **feature** for a species occupies a separate **track**. The feature is written in italics next to the reporter name (e.g. **PCNA**–_Count_) in the track header. In the current workspace, **53BP1** is represented by the feature _foci #_ (a raw count of the number of 53BP1 foci) and **PCNA** is represented by _std var_ (a measure of punctate patterning in the PCNA signal within the nucleus). Other features could include mean intensity or cell size.
+    This dataset contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain separate fluorescent biosensors for two biological species: **53BP1-mVenus** and **PCNA-mCherry**. We use the term **species** to refer to a distinct pool of molecules that have either been measured (e.g., **53BP1-mVenus** levels acquired by live imaging) or simulated by a computational model (e.g., **53BP1** produced through model simulation). In the Data Browser, each image **feature** for a species occupies a separate **track**. The feature is written in italics next to the reporter name (e.g. **PCNA**–_Count_) in the track header. In the current RPE-1 workspace, **53BP1** is represented by the feature _foci #_ (a raw count of the number of 53BP1 foci) and **PCNA** is represented by _std var_ (a measure of punctate patterning in the PCNA signal within the nucleus). Other features could include mean intensity or cell size.
 
     Each track can be collapsed using the _Collapse track_ button ![Collapse button](https://user-images.githubusercontent.com/289957/30701372-1a26b27c-9eb8-11e7-8d33-a9019c43774e.png). When a track is collapsed, the average time series remains visible.
 
-* Mouse over the shaded rectangles in the **53BP1-mVenus** track to see raw values for the number of **53BP1 foci** over time for an individual cell.
+* Mouse over the shaded rectangles in the **53BP1-mVenus** track to see raw values for the number of 53BP1 foci over time for an individual cell.
 
     ![Value tooltip](https://user-images.githubusercontent.com/289957/30700763-8850ae3a-9eb6-11e7-9085-ca0ad41b55dd.png)
 
-* Plot a time-series for **53BP1 foci** for an individual cell by clicking the _Toggle time-series display_ button next to a row of single-cell data.
-
-    ![Trace select](https://user-images.githubusercontent.com/289957/30701781-249e1faa-9eb9-11e7-9b65-2233f2516c63.png)
-
     Time-series for individual cells can be visualized in the **Time Series** plot in the Analysis Plots panel. 
-Selected average traces for an entire track are shown with thicker lines, and traces for individual cell traces are shown with thinner lines. 
+Selected average traces for an entire track are shown with thicker lines, and traces for individual cell traces are shown with thinner lines.
 
-* Mouseover a particular time series to highlight that trace.
+* Plot a time-series of 53BP1 foci for an individual cell by clicking the _Toggle time-series display_ button next to a row of single-cell data in the **53BP1-mVenus** track.
+
+    ![Trace select](https://user-images.githubusercontent.com/289957/30701781-249e1faa-9eb9-11e7-9b65-2233f2516c63.png) 
+
+* Mouseover a particular time series to highlight it.
 
     ![Time Series Plot](https://user-images.githubusercontent.com/289957/30702006-c2019164-9eb9-11e7-9b29-79b8efef3bd6.png)
 
