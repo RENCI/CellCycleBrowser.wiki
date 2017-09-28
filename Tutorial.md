@@ -16,15 +16,13 @@ Welcome to the Cell Cycle Browser (CCB) tutorial. As you follow along the tutori
 
     ![Workspace selection](https://user-images.githubusercontent.com/289957/30700453-abe9154a-9eb5-11e7-9c05-6369faaee36d.png)
 
-    This dataset contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain separate fluorescent **reporters** for two biological **species** `XXX: Is this correct? I think we should introduce the term species here if you think it is appropriate`: **53BP1-mVenus** and **PCNA-mCherry**. In the Data Browser, each particular **feature** for a reporter `XXX: species?` occupies a separate **track**. The feature is written in italics next to the reporter name (e.g. **PCNA**–_Count_) in the track header. In this workspace, both **PCNA** and **53BP1** are represented by the feature **Count** **(XXX: This is not true for the current data)**, which indicates the number of **PCNA** or **53BP1 foci** for each cell over time. Other features could include mean intensity or cell size.
+    This dataset contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain separate fluorescent biosensors for two biological species: **53BP1-mVenus** and **PCNA-mCherry**. We use the term **Species** to refer to a distinct pool of molecules that have either been measured (e.g., **53BP1-mVenus** levels acquired by live imaging) or simulated by a computational model (e.g., 53BP1 produced through model simulation). In the Data Browser, each image **feature** for a species occupies a separate **track**. The feature is written in italics next to the reporter name (e.g. **PCNA**–_Count_) in the track header. In the current workspace, **53BP1** is represented by the feature _foci #_ (a raw count of the number of 53BP1 foci) and **PCNA** is represented by _std var_ (a measure of punctate patterning in the PCNA signal within the nucleus). Other features could include mean intensity or cell size.
 
     Each track can be collapsed using the _Collapse track_ button ![Collapse button](https://user-images.githubusercontent.com/289957/30701372-1a26b27c-9eb8-11e7-8d33-a9019c43774e.png). When a track is collapsed, the average time series remains visible.
 
 * Mouse over the shaded rectangles in the **53BP1-mVenus** track to see raw values for the number of **53BP1 foci** over time for an individual cell.
 
     ![Value tooltip](https://user-images.githubusercontent.com/289957/30700763-8850ae3a-9eb6-11e7-9085-ca0ad41b55dd.png)
-
-    `This dataset contains single-cell traces for two fluorescent reporters, **PCNA** and **53BP1**, in retinal pigment epithelial cells. Each reporter occupies a separate track, which displays single-cell traces for a particular feature of a biosensor (e.g., number of **53BP1 foci**, mean intensity of **OCT4**) XXX: This is redundant with text above`
 
 * Plot a time-series for **53BP1 foci** for an individual cell by clicking the _Toggle time-series display_ button next to a row of single-cell data.
 
@@ -83,7 +81,7 @@ For certain datasets, we can also perform a virtual flow cytometry cell cycle an
 
 * Load the **FUCCI Live-Cell Data** by selecting it from the _Datasets_ dropdown menu.
 
-    Note that there is a phase track because phase information is included in the dataset as a specific feature. Future versions of the CCB may include the ability to estimate phase locations based on single cell data.
+    Note that there is a phase track because phase information is included in the dataset as an image feature. Future versions of the CCB may include the ability to estimate phase locations based on single cell data.
 
     Examine the **Cell Cycle Analysis** plot that is now visible. It is constructed from time-lapse traces of individual cells using the formula described by Toettcher et al [1].
 
@@ -95,7 +93,7 @@ For certain datasets, we can also perform a virtual flow cytometry cell cycle an
 
     Since the phase information is available for the **FUCCI Live-Cell Data**, we can overlay phase status onto single cell traces.
 
-* Click on the _Show phase overlay_ button ![Show phases button](https://user-images.githubusercontent.com/289957/30704604-323e9dbc-9ec1-11e7-81e3-3f990ad1aa6a.png) to show phase information atop single-cell traces.
+* Click on the _Show phase overlay_ button ![Show phases button](https://user-images.githubusercontent.com/289957/30704604-323e9dbc-9ec1-11e7-81e3-3f990ad1aa6a.png) to superimpose phase information onto single-cell traces.
 
     ![Phase overlay](https://user-images.githubusercontent.com/289957/30705153-b0b2d2ac-9ec2-11e7-91f5-ef8b24978e7e.png)
 
@@ -129,25 +127,25 @@ The **Map Visualization** in the left panel shows a representation of the curren
 
     After the simulation completes you will see 3 new tracks in the Data Browser panel. Note that the first track contains phase information. This is because simulations keep track of the phase of each cell and can indicate when a given cell transitions between phases. 
 
-    Note that the simulation also produced a **53BP1** trace and a **p16** trace. **53BP1** was also measured in the **RPE-1 Cell Line Data**, and can be directly compared to the simulation. **p16** is a new species present in the model but not in the experimental data. It could be useful for predicting what the behavior of **p16** might be if it were to be measured experimentally.
+    Note that the simulation also produced a **53BP1** trace and a **p21** trace. Recall that **53BP1** was measured in the **RPE-1 Cell Line Data** and can be directly compared to the simulation. However, **p21** is a new species present in the model that is not present in the experimental data. Simulating the expression of p21 could be useful for predicting its influence on cell cycle progression or for future experiments that measure p21 dynamics.
 
 ## Expression Levels
 
-Let's now change the expression level of one of the species in the model. You can think of this as over-expressing a particular protein. Notice that all species in this model--**53BP1**, **PCNA**, and **p16**--are shown at '1x' levels, as shows in the _Expression levels_ sliders `XXX: Only 2 species in current RPE-1 model`. Although the absolute levels of each species differ, these represent the basal levels of each protein. Moving the expression level slider for a species to the right results in an fold increase in expression. Sliding to the left results in a fold reduction. Reducing the fold change far enough to the left results in complete elimination of the species. This action is equivalent to "knocking" out the species.
+Let's now change the expression level of one of the species in the model. You can think of this as over-expressing a particular protein. Notice that both species in this model--**53BP1** and **p21**--are shown at '1x' levels, as shown in the _Expression levels_ sliders. Although the absolute levels of each species may differ, these represent the basal levels of each protein. Moving the expression level slider for a species to the right therefore results in an fold increase in expression. Sliding to the left results in a fold reduction. Reducing the fold change far enough to the left results in complete elimination of the species. This action is equivalent to experimentally "knocking out" the species.
 
-* Increase the level of DNA damage in the model by increasing the **53BP1** _Expression levels_ slider `XXX: Say by how much?`.
+* Increase the level of DNA damage in the model by increasing the **53BP1** _Expression levels_ slider to 3x the basal level.
 
     Note that when you increase the expression of a species, its size increases in the Map Visualization. You may double-click on the small circle to return to the 1x value.
 
-    Increasing the expression of **53BP1** is expected to lengthen the cell cycle, since **53BP1** negatively regulates the **G1/S** transition and the **G2-M/G1** transition.
+    Increasing the levels of **53BP1** is expected to lengthen the cell cycle, since **53BP1** negatively regulates the **G1/S** transition and the **G2-M/G1** transition.
 
 * Click the _Run simulation_ button to simulate the model again and determine the change in cell cycle duration.
 
-    Examine the average cell cycle length for this simulation. Its duration should have increased.
+    Examine the average cell cycle length for this simulation. Its duration should have increased from ~19h to ~21h. Note also that the growth curve for the simulated cell cycle becomes less steep as a result of increasing 53BP1 levels.
 
 ## Species→Phase Interactions
 
-Other important parameters in the model are the effects of species on the transitions between phases. For example, expression of a strong cyclin dependent kinase inhibitor, such as **p16**, will slow progress through **G1**. Note that p16 shows a blue inhibitory connection to the **G1/S** transition in the map diagram `XXX: Discuss what the interaction parameters represent, e.g. rate equations exponents?`
+Other important parameters in the model are the effects of species on the transitions between phases. For example, expression of a strong cyclin dependent kinase inhibitor, such as **p21**, will slow progress through **G1**. Note that p21 shows a blue inhibitory connection to the **G1/S** transition in the map diagram.
 
 * Click the **G2** phase in the Map Visualization. Note that this activates the **G2** tab for the _Species→phase interactions_ sliders. Now move the slider for **53BP1→G2** to the left, making this influence even more strongly negative `XXX: Say how much to slide?`. Simulate the model.
 
