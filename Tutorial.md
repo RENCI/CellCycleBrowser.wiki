@@ -97,7 +97,9 @@ For certain datasets, we can also perform a virtual flow cytometry cell cycle an
 
     ![Phase overlay](https://user-images.githubusercontent.com/289957/30705153-b0b2d2ac-9ec2-11e7-91f5-ef8b24978e7e.png)
 
-    `XXX: Also mention showing phase information in Time Series plot? - I don't see phase information being shown in Time Series plot`
+* Click on the _Toggle time series display_ button next to one of the phase traces to show that phase trace in the Time Series plot.
+
+
 
 # Section II. Simulating and Perturbing the Cell Cycle
 
@@ -128,6 +130,10 @@ The **Map Visualization** in the left panel shows a representation of the curren
     After the simulation completes you will see 3 new tracks in the Data Browser panel. Note that the first track contains phase information. This is because simulations keep track of the phase of each cell and can indicate when a given cell transitions between phases. 
 
     Note that the simulation also produced a **53BP1** trace and a **p21** trace. Recall that **53BP1** was measured in the **RPE-1 Cell Line Data** and can be directly compared to the simulation. However, **p21** is a new species present in the model that is not present in the experimental data. Simulating the expression of p21 could be useful for predicting its influence on cell cycle progression or for future experiments that measure p21 dynamics.
+
+* Run the model simulation again by clicking the green _Run simulation_ button.
+
+    Note that the simulation output has changed, due to the stochastic nature of the simulation algorithm. The average trace should appear relatively similar, however.
 
 ## Expression Levels
 
