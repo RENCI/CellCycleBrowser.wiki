@@ -99,7 +99,7 @@ For certain datasets, we can also perform a virtual flow cytometry cell cycle an
 
 * Click on the _Toggle time series display_ button next to one of the phase traces to show that phase trace in the Time Series plot.
 
-
+![Toggle phase trace time series display](https://user-images.githubusercontent.com/289957/31040527-4ef357a4-a556-11e7-9592-22e7ba6dca8b.png)
 
 # Section II. Simulating and Perturbing the Cell Cycle
 
