@@ -163,4 +163,6 @@ Another way to alter the model is to change the way that species interact with e
 
     This weakens the interaction between DNA damage and **p21** expression. Since **p21** expression slows the **G1/S** transition, weakening the interaction between **53BP1** and **p21** increases cell cycle length.
 
-`1. Toettcher JE, Loewer A, Ostheimer GJ, Yaffe MB, Tidor B, Lahav G. Distinct mechanisms act in concert to mediate cell cycle arrest. Proc Natl Acad Sci U S A. 2009 106(3):785-90.
+***
+
+1. Toettcher JE, Loewer A, Ostheimer GJ, Yaffe MB, Tidor B, Lahav G. Distinct mechanisms act in concert to mediate cell cycle arrest. Proc Natl Acad Sci U S A. 2009 106(3):785-90.
