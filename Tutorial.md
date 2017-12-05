@@ -14,7 +14,7 @@ Welcome to the Cell Cycle Browser (CCB) tutorial. As you follow along the tutori
 
 * Load the **RPE-1 Demo Workspace** by selecting it from the _Workspace_ dropdown menu.
 
-    ![Workspace selection](https://user-images.githubusercontent.com/289957/30700453-abe9154a-9eb5-11e7-9c05-6369faaee36d.png)
+    ![Workspace selection](https://user-images.githubusercontent.com/289957/33625337-3b25ea36-d9c5-11e7-87e4-b82b6f9c3d72.png)
 
     This dataset contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain separate fluorescent biosensors for two biological species: **53BP1-mVenus** and **PCNA-mCherry**. We use the term **species** to refer to a distinct pool of molecules that have either been measured (e.g., **53BP1-mVenus** levels acquired by live imaging) or simulated by a computational model (e.g., **53BP1** produced through model simulation). In the Data Browser, each image **feature** for a species occupies a separate **track**. The feature is written in italics next to the reporter name (e.g. **PCNA**–_Count_) in the track header. In the current RPE-1 workspace, **53BP1** is represented by the feature _foci #_ (a raw count of the number of 53BP1 foci) and **PCNA** is represented by _std var_ (a measure of punctate patterning in the PCNA signal within the nucleus). Other features could include mean intensity or cell size.
 
