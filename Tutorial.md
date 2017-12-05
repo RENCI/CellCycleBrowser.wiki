@@ -135,7 +135,7 @@ The **Map Visualization** in the left panel shows a representation of the curren
 
 ## Expression Levels
 
-Let's now change the expression level of one of the species in the model. You can think of this as over-expressing a particular protein. Notice that both species in this model--**53BP1** and **p21**--are shown at '1x' levels, as shown in the _Expression levels_ sliders. Although the absolute levels of each species may differ, these represent the basal levels of each protein. Moving the expression level slider for a species to the right therefore results in an fold increase in expression. Sliding to the left results in a fold reduction. Reducing the fold change far enough to the left results in nearly complete elimination of the species. This action is equivalent to experimentally "knocking down" the species.
+Let's now change the expression level of one of the species in the model. You can think of this as over-expressing a particular protein. Notice that both species in this model—**53BP1** and **p21**—are shown at '1x' levels, as shown in the _Expression levels_ sliders. Although the absolute levels of each species may differ, these represent the basal levels of each protein. Moving the expression level slider for a species to the right therefore results in an fold increase in expression. Sliding to the left results in a fold reduction. Reducing the fold change far enough to the left results in nearly complete elimination of the species. This action is equivalent to experimentally "knocking down" the species.
 
 * Increase the level of DNA damage in the model by increasing the **53BP1** _Expression levels_ slider to 2x the basal level.
 
