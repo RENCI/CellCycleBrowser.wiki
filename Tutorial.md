@@ -107,8 +107,7 @@ The CCB enables you to simulate cell cycle progression using computational model
 
 The **Map Visualization** in the left panel shows a representation of the current model parameters. A model contains **expression levels** per species, **species to phase interactions**, and **species to species interactions** per phase. Each species is represented as a circular node, with size proportional to expression level (as a fold change compared to the initial value specified in the model). The species are replicated for each phase, and links between species and between species and the phase transition lines indicate the interaction between those entities, color-mapped from blue (inhibiting) through grey to red (promoting). 
 
-![Map visualization](https://user-images.githubusercontent.com/289957/30710732-851dedae-9ed4-11e7-821c-1a5d10475325.png)
-`XXX: Replace image when model is finalized`
+![Map visualization](https://user-images.githubusercontent.com/289957/33613382-822479fc-d9a2-11e7-89c3-4352323ab43a.png)
 
 * Mouseover any species to highlight all interactions with that species, mouseover any link to show all interactions between those species (or that species and all phases), and mouseover any transition line to show all interactions with any phase.
 
