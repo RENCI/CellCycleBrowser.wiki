@@ -137,32 +137,32 @@ The **Map Visualization** in the left panel shows a representation of the curren
 
 ## Expression Levels
 
-Let's now change the expression level of one of the species in the model. You can think of this as over-expressing a particular protein. Notice that both species in this model--**53BP1** and **p21**--are shown at '1x' levels, as shown in the _Expression levels_ sliders. Although the absolute levels of each species may differ, these represent the basal levels of each protein. Moving the expression level slider for a species to the right therefore results in an fold increase in expression. Sliding to the left results in a fold reduction. Reducing the fold change far enough to the left results in complete elimination of the species. This action is equivalent to experimentally "knocking out" the species.
+Let's now change the expression level of one of the species in the model. You can think of this as over-expressing a particular protein. Notice that both species in this model--**53BP1** and **p21**--are shown at '1x' levels, as shown in the _Expression levels_ sliders. Although the absolute levels of each species may differ, these represent the basal levels of each protein. Moving the expression level slider for a species to the right therefore results in an fold increase in expression. Sliding to the left results in a fold reduction. Reducing the fold change far enough to the left results in nearly complete elimination of the species. This action is equivalent to experimentally "knocking down" the species.
 
-* Increase the level of DNA damage in the model by increasing the **53BP1** _Expression levels_ slider to 3x the basal level.
+* Increase the level of DNA damage in the model by increasing the **53BP1** _Expression levels_ slider to 2x the basal level.
 
     Note that when you increase the expression of a species, its size increases in the Map Visualization. You may double-click on the small circle to return to the 1x value.
 
-    Increasing the levels of **53BP1** is expected to lengthen the cell cycle, since **53BP1** negatively regulates the **G1/S** transition and the **G2-M/G1** transition.
+    Increasing the levels of **53BP1** is expected to lengthen the cell cycle, since **53BP1** positively regulates p21, which negatively regulates both the **G1/S** transition and the **G2M/G1** transition.
 
 * Click the _Run simulation_ button to simulate the model again and determine the change in cell cycle duration.
 
-    Examine the average cell cycle length for this simulation. Its duration should have increased from ~19h to ~21h. Note also that the growth curve for the simulated cell cycle becomes less steep as a result of increasing 53BP1 levels.
+    Examine the average cell cycle length for this simulation. Its duration should have increased from ~23h to ~29h. Note also that the growth curve for the simulated cell cycle becomes less steep as a result of increasing 53BP1 levels.
 
 ## Species→Phase Interactions
 
-Other important parameters in the model are the effects of species on the transitions between phases. For example, expression of a strong cyclin dependent kinase inhibitor, such as **p21**, will slow progress through **G1**. Note that p21 shows a blue inhibitory connection to the **G1/S** transition in the map diagram.
+Other important parameters in the model are the effects of species on the transitions between phases. For example, expression of a strong cyclin dependent kinase inhibitor, such as **p21**, will slow progress through **G1** and **G2M**. Note that p21 shows a blue inhibitory connection both to the **G1/S** and **G2M/G1** transition in the map diagram. 
 
-* Click the **G2** phase in the Map Visualization. Note that this activates the **G2** tab for the _Species→phase interactions_ sliders. Now move the slider for **53BP1→G2** to the left, making this influence even more strongly negative `XXX: Say how much to slide?`. Simulate the model.
+* Click the **G2M** phase in the Map Visualization. Note that this activates the **G2M** tab for the _Species→phase interactions_ sliders. Now move the slider for **p21→G2M** to the right until the inhibitory arrow in the map disappears, eliminating the influence of p21 on the G2M/G1 transition. Simulate the model.
 
-    Notice that not only has the cell cycle lengthened, but that the duration of **G2** specifically has increased. This may be seen in the simulation output tracks and the Cell Cycle Analysis plot. This effect could represent a stronger **G2** checkpoint in the presence of DNA damage.
+    Notice that the cell cycle has shortened to ~21 hours. Specifically, the duration of G2M should have decreased. This may be seen in the simulation output tracks and the Cell Cycle Analysis plot. This effect could represent a weaker **G2** checkpoint in the presence of DNA damage.
 
 ## Species→Species Interactions
 
-Another way to alter the model is to change the way that species interact with each other. These species→species interactions can change during the cell cycle, and are specified for each phase. 
+Another way to alter the model is to change the way that species interact with each other. These species→species interactions can change during the cell cycle, and are specified for each phase. Let's try eliminating the positive effect of 53BP1 on p21. This change is equivalent to disrupting the DNA damage checkpoint in a cancer cell.
 
-* Under _Species→species interactions_, click the _G1_ tab. Increase the _53BP1→p16_ slider from 1 to 2.
+* Under _Species→species interactions_, click the _G1_ tab. Decrease the _53BP1→p21_ slider until you have eliminated the positive arrow from 53BP1 to p21 in the map.
 
-    This strengthens the interaction between DNA damage and **p16** expression. So the same amount of damage lengthens the cell cycle duration by producing a more potent increase in **p16** levels. Since **p16** expression slows the **G1/S** transition, strengthening the interaction between **53BP1** and **p16** increases cell cycle length.
+    This weakens the interaction between DNA damage and **p21** expression. Since **p21** expression slows the **G1/S** transition, weakening the interaction between **53BP1** and **p21** increases cell cycle length.
 
-`1. [XXX: ADD REFERENCE]`
+`1. Toettcher JE, Loewer A, Ostheimer GJ, Yaffe MB, Tidor B, Lahav G. Distinct mechanisms act in concert to mediate cell cycle arrest. Proc Natl Acad Sci U S A. 2009 106(3):785-90.
