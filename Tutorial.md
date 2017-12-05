@@ -111,8 +111,7 @@ The **Map Visualization** in the left panel shows a representation of the curren
 
 * Mouseover any species to highlight all interactions with that species, mouseover any link to show all interactions between those species (or that species and all phases), and mouseover any transition line to show all interactions with any phase.
 
-    ![Map mouseover](https://user-images.githubusercontent.com/289957/30711045-7e98122e-9ed5-11e7-9753-36f84b811858.png)
-`XXX: Replace image when model is finalized`
+    ![Map mouseover](https://user-images.githubusercontent.com/289957/33613945-f95867ee-d9a3-11e7-8621-73def4677d4d.png)
 
     Sliders below the Map Visualization enable the adjustment of model and simulation parameters. Click any phase in the Map Visualization to active the slider tabs for that phase (and vice versa). You can change models with the _Model_ dropdown above the Map Visualization. Only one model can be loaded at a time. Stars next to the model indicate models belonging to the current workspace. Future versions of the CCB will enable users to compare multiple models and simulation runs at the same time.
 
