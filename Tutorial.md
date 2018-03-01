@@ -168,7 +168,7 @@ Another way to alter the model is to change the way that species interact with e
 1. Toettcher JE, Loewer A, Ostheimer GJ, Yaffe MB, Tidor B, Lahav G. Distinct mechanisms act in concert to mediate cell cycle arrest. Proc Natl Acad Sci U S A. 2009 106(3):785-90.
 
 # Section III: Create your own playground workspace to visually analyze your own data
-* Click the ![human icon](https://user-images.githubusercontent.com/476302/36873044-53c35616-1d75-11e8-9844-b0b879c11e48.png) on the top of the page to create your own guest playground workspace, which will take you to a new page that allows you to create a new guest workspace of your own by uploading your own data and model.
+* Click the human icon![human icon](https://user-images.githubusercontent.com/476302/36873044-53c35616-1d75-11e8-9844-b0b879c11e48.png) on the top of the page to create your own guest playground workspace, which will take you to a new page that allows you to create a new guest workspace of your own by uploading your own data and model.
 * On the new page, fill in the information below as needed to create your own guest playground workspace:
   * Input name and description for your new workspace. These two fields are required to in order to identify your workspace on the user interface. 
   * Click ```Choose Files``` button to choose csv datasets to upload from your local disk to the server. You can choose multiple datsets if needed.
