@@ -10,6 +10,8 @@ Welcome to the Cell Cycle Browser (CCB) tutorial. As you follow along the tutori
   * The **Model** panel, on the left-hand side, displays a graphical representation of the cell cycle based on a computational model, along with controls to adjust the model. 
   * The **Analysis Plots** panel, on the right-hand site, displays different analysis plots that provide additional information about the experimental and simulated data.
 
+  Hover over any information icon ![Information icon](https://user-images.githubusercontent.com/289957/37381397-54dd9ece-2713-11e8-9cfd-efd305163023.png) to receive pop-up information about that section of the CCB. Click the _Save SVG_ button ![Information icon](https://user-images.githubusercontent.com/289957/37381400-595ce6d0-2713-11e8-8e64-abf7ad115dcb.png) in any plot to download an SVG version of the plot.
+
 ## Time-Series Analysis
 
 * Load the **RPE-1 Demo Workspace** by selecting it from the _Workspace_ dropdown menu.
@@ -204,6 +206,8 @@ It can be useful to understand how well a given simulation run matches to certai
 * Compare the time series visually.
 
 * Collapse the _Simulation parameters_, _Expression levels_, _Species→phase interactions_, and _Species→species interactions_ panels so that the _Model fit_ panel is more easily visible.
+
+    ![Model fit panel](https://user-images.githubusercontent.com/289957/37381253-825a0b22-2712-11e8-8efe-af585edfc042.png)
 
 * In the _Model fit_ panel, select **PCNA** from the _Simulation_ dropdown and **PCNA-mCherry** from the _Data_ dropdown.
 
