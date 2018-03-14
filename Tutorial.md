@@ -55,11 +55,17 @@ Selected average traces for an entire track are shown with thicker lines, and tr
 
     You can also stretch data so that all traces are aligned at both the beginning and end of the cell cycle. 
 
-* Stretch single-cell traces to a common time axis using the _Stretch data_ button
+* Stretch single-cell traces to a common time axis using the _Stretch data_ button.
   
     ![Stretch align button](https://user-images.githubusercontent.com/289957/30703034-958749b4-9ebc-11e7-81bf-ad9b28513bf4.png)
 
     Note that stretching the traces changes the x-axis from time units to % completion, since the time units have been distorted for individual cells.
+
+    It is often useful to be able to group similar traces together. To facilitate this, you can perform hierarchical clustering based on the current rescale and alignment settings.
+
+* Perform hierarchical clustering by pressing the _Cluster traces_ button ![Cluster traces button](https://user-images.githubusercontent.com/289957/37377446-5527bba2-2700-11e8-9ebc-1305b2c05e3f.png).
+
+![Hierarchical clustering]https://user-images.githubusercontent.com/289957/37377663-af02bfd6-2701-11e8-8d4d-3f801d4f195f.png
 
 ## Growth Curve Analysis
 
