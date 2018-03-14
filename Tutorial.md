@@ -29,7 +29,7 @@ Selected average traces for an entire track are shown with thicker lines, and tr
 
 * Plot a time-series of 53BP1 foci for an individual cell by clicking the _Toggle time-series display_ button next to a row of single-cell data in the **53BP1-mVenus** track.
 
-    ![Trace select](https://user-images.githubusercontent.com/289957/30701781-249e1faa-9eb9-11e7-9b65-2233f2516c63.png) 
+    ![Trace select](https://user-images.githubusercontent.com/289957/37377004-b9a9bb50-26fd-11e8-9b98-90cf58973408.png) 
 
 * Mouseover a particular time series to highlight it.
 
