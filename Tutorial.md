@@ -137,6 +137,8 @@ The **Map Visualization** in the left panel shows a representation of the curren
 
 Sliders below the Map Visualization enable the adjustment of model and simulation parameters. Click any phase in the Map Visualization to active the slider tabs for that phase (and vice versa). You can change models with the _Model_ dropdown above the Map Visualization. Only one model can be loaded at a time. Stars next to the model indicate models belonging to the current workspace. Future versions of the CCB will enable users to compare multiple models and simulation runs at the same time.
 
+* Reload the **RPE-1 Demo Workspace** from the _Workspace_ dropdown menu.
+
 * Run a model simulation by clicking the green _Run simulation_ button. A red _Cancel simulation_ button will also appear to enable you to stop the simulation. Any error messages will appear in a red box below the _Run simulation_ button. Simulation progress through each cell, and through each phase per cell, are indicated by two progress bars.
 
     ![Run simulation button](https://user-images.githubusercontent.com/289957/37378745-e1661b9e-2706-11e8-9c08-bd066f861312.png)
@@ -184,6 +186,34 @@ Another way to alter the model is to change the way that species interact with e
 * Under _Species→species interactions_, click the _G1_ tab. Decrease the _53BP1→p21_ slider until you have eliminated the positive arrow from 53BP1 to p21 in the map.
 
     This weakens the interaction between DNA damage and **p21** expression. Since **p21** expression slows the **G1/S** transition, weakening the interaction between **53BP1** and **p21** increases cell cycle length.
+
+## Model Fit
+
+It can be useful to understand how well a given simulation run matches to certain experimental data. To do so, you can calculate the fit between any track from the current simulation, and any track from the currently loaded experimental data. Two fit methods, average difference and correlation, based on the stretched and rescaled average trace for each track, are available.
+
+* Load the **U20S Demo Workspace** from the _Workspace_ dropdown menu.
+
+* Stretch the data to a common time axis using the _Stretch data_ button.
+
+* Click the _Run simulation_ button.
+
+* Show only **PCNA-mCherry** and **PCNA** Average traces in the Time Series plot (using the _Toggle time series display_ button next to each average trace).
+
+* Rescale the **PCNA-mCherry** and **PCNA** tracks with the _Rescale traces_ button.
+
+* Compare the time series visually.
+
+* Collapse the _Simulation parameters_, _Expression levels_, _Species→phase interactions_, and _Species→species interactions_ panels so that the _Model fit_ panel is more easily visible.
+
+* In the _Model fit_ panel, select **PCNA** from the _Simulation_ dropdown and **PCNA-mCherry** from the _Data_ dropdown.
+
+* Click the _Compute_ button. 
+
+    The model fit will be shown (color-coded for goodness of fit), based on the average difference between samples in the two average traces for the selected tracks.
+
+* Select *Correlation* from the _Method_ dropdown and click the _Compute_ button.
+
+    The model fit based on the correlation between the two average traces will now be shown. Feel free to experiment with different simulation runs, and different simulation and data track comparisons.
 
 ***
 
