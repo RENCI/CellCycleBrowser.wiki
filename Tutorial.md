@@ -151,7 +151,7 @@ Sliders below the Map Visualization enable the adjustment of model and simulatio
 
     Note that the simulation also produced a **53BP1** trace and a **p21** trace. Recall that **53BP1** was measured in the **RPE-1 Cell Line Data** and can be directly compared to the simulation. However, **p21** is a new species present in the model that is not present in the experimental data. Simulating the expression of p21 could be useful for predicting its influence on cell cycle progression or for future experiments that measure p21 dynamics.
 
-    * Run the model simulation again by clicking the green _Run simulation_ button.
+* Run the model simulation again by clicking the green _Run simulation_ button.
 
     Note that the simulation output has changed, due to the stochastic nature of the simulation algorithm. The average trace should appear relatively similar, however.
 
