@@ -27,7 +27,7 @@ Welcome to the Cell Cycle Browser (CCB) tutorial. As you follow along the tutori
     Time-series for individual cells can be visualized in the **Time Series** plot in the Analysis Plots panel. 
 Selected average traces for an entire track are shown with thicker lines, and traces for individual cell traces are shown with thinner lines.
 
-* Plot a time-series of 53BP1 foci for an individual cell by clicking the _Toggle time-series display_ button next to a row of single-cell data in the **53BP1-mVenus** track.
+* Plot a time-series of 53BP1 foci for an individual cell by clicking the _Toggle time-series display_ button next to a row of single-cell data in the **53BP1-mVenus** track. Note that time-series of all features for that cell (i.e. in other tracks) can be turned on or off using the green check mark or red x buttons.
 
     ![Trace select](https://user-images.githubusercontent.com/289957/37377004-b9a9bb50-26fd-11e8-9b98-90cf58973408.png) 
 
