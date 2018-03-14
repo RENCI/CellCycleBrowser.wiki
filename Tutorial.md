@@ -33,7 +33,7 @@ Selected average traces for an entire track are shown with thicker lines, and tr
 
     ![Trace select](https://user-images.githubusercontent.com/289957/37377004-b9a9bb50-26fd-11e8-9b98-90cf58973408.png) 
 
-* Mouseover a particular time series to highlight it. Note that the cell names in each track are also highlighted.
+* Mouseover a particular time series to highlight it. Note that the cell names in each track are also highlighted. You can also mouseover a trace name to highlight its time series (if visible).
 
     ![Time Series Plot](https://user-images.githubusercontent.com/289957/30702006-c2019164-9eb9-11e7-9b29-79b8efef3bd6.png)
 
