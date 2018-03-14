@@ -22,6 +22,8 @@ This dataset contains single-cell traces acquired from retinal pigment epithelia
 
 Each track can be collapsed using the _Collapse track_ button ![Collapse button](https://user-images.githubusercontent.com/289957/30701372-1a26b27c-9eb8-11e7-8d33-a9019c43774e.png). When a track is collapsed, the average time series remains visible.
 
+Tracks can also be sorted using the different options in the _Sort tracks_ bar, or arranged manually by clicking and dragging the header of any track and releasing it in the gap between any two other tracks.
+
 * Mouse over the shaded rectangles in the **53BP1-mVenus** track to see raw values for the number of 53BP1 foci over time for an individual cell.
 
     ![Value tooltip](https://user-images.githubusercontent.com/289957/37376920-2f800f56-26fd-11e8-94ed-c23da517cb8f.png)
