@@ -22,7 +22,7 @@ Welcome to the Cell Cycle Browser (CCB) tutorial. As you follow along the tutori
 
 * Mouse over the shaded rectangles in the **53BP1-mVenus** track to see raw values for the number of 53BP1 foci over time for an individual cell.
 
-    ![Value tooltip](https://user-images.githubusercontent.com/289957/30700763-8850ae3a-9eb6-11e7-9085-ca0ad41b55dd.png)
+    ![Value tooltip](https://user-images.githubusercontent.com/289957/37376920-2f800f56-26fd-11e8-94ed-c23da517cb8f.png)
 
     Time-series for individual cells can be visualized in the **Time Series** plot in the Analysis Plots panel. 
 Selected average traces for an entire track are shown with thicker lines, and traces for individual cell traces are shown with thinner lines.
