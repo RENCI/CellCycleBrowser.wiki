@@ -16,15 +16,17 @@ Welcome to the Cell Cycle Browser (CCB) tutorial. As you follow along the tutori
 
     ![Workspace selection](https://user-images.githubusercontent.com/289957/33625337-3b25ea36-d9c5-11e7-87e4-b82b6f9c3d72.png)
 
-    This dataset contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain separate fluorescent biosensors for two biological species: **53BP1-mVenus** and **PCNA-mCherry**. We use the term **species** to refer to a distinct pool of molecules that have either been measured (e.g., **53BP1-mVenus** levels acquired by live imaging) or simulated by a computational model (e.g., **53BP1** produced through model simulation). In the Data Browser, each image **feature** for a species occupies a separate **track**. The feature is written in italics next to the reporter name (e.g. **PCNA**–_Count_) in the track header. In the current RPE-1 workspace, **53BP1** is represented by the feature _foci #_ (a raw count of the number of 53BP1 foci) and **PCNA** is represented by _std var_ (a measure of punctate patterning in the PCNA signal within the nucleus). Other features could include mean intensity or cell size.
+This dataset contains single-cell traces acquired from retinal pigment epithelial cells. The cells contain separate fluorescent biosensors for two biological species: **53BP1-mVenus** and **PCNA-mCherry**. We use the term **species** to refer to a distinct pool of molecules that have either been measured (e.g., **53BP1-mVenus** levels acquired by live imaging) or simulated by a computational model (e.g., **53BP1** produced through model simulation). In the Data Browser, each image **feature** for a species occupies a separate **track**. The feature is written in italics next to the reporter name (e.g. **PCNA**–_Count_) in the track header. In the current RPE-1 workspace, **53BP1** is represented by the feature _foci #_ (a raw count of the number of 53BP1 foci) and **PCNA** is represented by _std var_ (a measure of punctate patterning in the PCNA signal within the nucleus). Other features could include mean intensity or cell size.
 
-    Each track can be collapsed using the _Collapse track_ button ![Collapse button](https://user-images.githubusercontent.com/289957/30701372-1a26b27c-9eb8-11e7-8d33-a9019c43774e.png). When a track is collapsed, the average time series remains visible.
+Each track can be collapsed using the _Collapse track_ button ![Collapse button](https://user-images.githubusercontent.com/289957/30701372-1a26b27c-9eb8-11e7-8d33-a9019c43774e.png). When a track is collapsed, the average time series remains visible.
 
 * Mouse over the shaded rectangles in the **53BP1-mVenus** track to see raw values for the number of 53BP1 foci over time for an individual cell.
 
     ![Value tooltip](https://user-images.githubusercontent.com/289957/37376920-2f800f56-26fd-11e8-94ed-c23da517cb8f.png)
 
-    Time series for individual cells can be visualized in the **Time Series** plot in the Analysis Plots panel. 
+***
+
+Time series for individual cells can be visualized in the **Time Series** plot in the Analysis Plots panel. 
 Selected average traces for an entire track are shown with thicker lines, and traces for individual cell traces are shown with thinner lines.
 
 * Plot a time series of 53BP1 foci for an individual cell by clicking the _Toggle time-series display_ button next to a row of single-cell data in the **53BP1-mVenus** track. Note that time series of all features for that cell (i.e. in other tracks) can be turned on or off using the green check mark or red x buttons.
@@ -35,17 +37,21 @@ Selected average traces for an entire track are shown with thicker lines, and tr
 
     ![Time Series Plot](https://user-images.githubusercontent.com/289957/30702006-c2019164-9eb9-11e7-9b29-79b8efef3bd6.png)
 
-    Examine the traces for **PCNA** in the **PCNA-mCherry** track. Note that they have the same overall pattern: a stretch of light gray, followed by a stretch of gray intensity increasing to a dark peak, followed by another stretch of light gray. 
+***
 
-    ![PCNA Trace](https://user-images.githubusercontent.com/289957/30702416-dce67cfa-9eba-11e7-9e4a-7063ee81ed4c.png)
+Examine the traces for **PCNA** in the **PCNA-mCherry** track. Note that they have the same overall pattern: a stretch of light gray, followed by a stretch of gray intensity increasing to a dark peak, followed by another stretch of light gray. 
 
-    This pattern corresponds to the cell cycle phases **G1**, **S**, and **G2/M**. Although the patterns are qualitatively similar, some traces show more intense gray values than other traces. It is often useful to rescale each trace individually so that the minimum and maximum gray values are the same. Such rescaling emphasizes the temporal behavior rather than the amplitude of the signals.
+![PCNA Trace](https://user-images.githubusercontent.com/289957/30702416-dce67cfa-9eba-11e7-9e4a-7063ee81ed4c.png)
+
+This pattern corresponds to the cell cycle phases **G1**, **S**, and **G2/M**. Although the patterns are qualitatively similar, some traces show more intense gray values than other traces. It is often useful to rescale each trace individually so that the minimum and maximum gray values are the same. Such rescaling emphasizes the temporal behavior rather than the amplitude of the signals.
 
 * Rescale the traces for **PCNA** by clicking on the _Rescale traces_ button ![Rescale traces button](https://user-images.githubusercontent.com/289957/30702599-5e6bc96a-9ebb-11e7-9ebd-4270bde38520.png).
 
     Note that the gray values show a greater dynamic range and that traces look more similar.
 
-    It is often useful to align single-cell traces according to when the cell cycle begins or ends. The Data Browser enables you to left align or right align the single cell traces.
+***
+
+It is often useful to align single-cell traces according to when the cell cycle begins or ends. The Data Browser enables you to left align or right align the single cell traces.
 
 * Align single-cell traces to the end of the cell cycle using the _Align right_ button.
 
@@ -53,7 +59,7 @@ Selected average traces for an entire track are shown with thicker lines, and tr
 
     Notice that the dark gray values in the **PCNA** track representing the **S/G2** transition are better aligned than when the traces were aligned to the beginning of the cell cycle. Note also that changing the alignment also updates the Time Series plot. 
 
-    You can also stretch data so that all traces are aligned at both the beginning and end of the cell cycle. 
+You can also stretch data so that all traces are aligned at both the beginning and end of the cell cycle. 
 
 * Stretch single-cell traces to a common time axis using the _Stretch data_ button.
   
@@ -61,11 +67,15 @@ Selected average traces for an entire track are shown with thicker lines, and tr
 
     Note that stretching the traces changes the x-axis from time units to % completion, since the time units have been distorted for individual cells.
 
-    It is often useful to be able to group similar traces together. To facilitate this, you can perform hierarchical clustering based on the current rescale and alignment settings.
+***
+
+It is often useful to be able to group similar traces together. To facilitate this, you can perform hierarchical clustering based on the average difference between traces at each sample point using the current rescale and alignment settings. 
 
 * Perform hierarchical clustering by pressing the _Cluster traces_ button ![Cluster traces button](https://user-images.githubusercontent.com/289957/37377446-5527bba2-2700-11e8-9ebc-1305b2c05e3f.png).
 
-![Hierarchical clustering]https://user-images.githubusercontent.com/289957/37377663-af02bfd6-2701-11e8-8d4d-3f801d4f195f.png
+    ![Hierarchical clustering](https://user-images.githubusercontent.com/289957/37377663-af02bfd6-2701-11e8-8d4d-3f801d4f195f.png)
+
+    A dendrogram is drawn next to the traces to show the hierarchical clustering. Note that the first trace is the most dissimilar, and is connected directly to the root. You can toggle dendrogram display with the _Show dendrogram_ button ![Show dendrogram button](https://user-images.githubusercontent.com/289957/37377539-e42c6348-2700-11e8-9957-aaf7b031ea22.png), and sort by the original ordering with the _Sort traces_ button ![Sort traces button](https://user-images.githubusercontent.com/289957/37377531-db5994d4-2700-11e8-891d-30d3bc03a5e2.png).
 
 ## Growth Curve Analysis
 
