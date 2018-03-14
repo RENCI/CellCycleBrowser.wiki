@@ -81,13 +81,15 @@ It is often useful to be able to group similar traces together. To facilitate th
 
 Let’s now examine the other visible analysis plot: the **Growth Curve** plot. Growth curves for each dataset are calculated from the average cell cycle duration using the formula: `y = 2 ^ (t / duration)`. So we would expect that cells with a shorter cell cycle duration would proliferate faster and show a steeper growth curve. Let’s now compare the growth curve of **RPE-1** cells to that of stem cells. 
 
-* Load the **H9 OCT4 Data** by selecting it from the _Datasets_ dropdown menu.
+* Load the **H9/OCT4-mCherry live-cell data** by selecting it from the _Datasets_ dropdown menu.
 
-    ![Dataset selection](https://user-images.githubusercontent.com/289957/30703987-43f9b4da-9ebf-11e7-9e00-5d674bc43abd.png)
+    ![Dataset selection](https://user-images.githubusercontent.com/289957/37378165-6f584678-2704-11e8-9c67-72379cb8d765.png)
 
-    Stars next to a dataset indicate datasets belonging to the current workspace. Take a look at the Growth Curve plot in the Analysis Plots panel. Note that there are now two curves: one for **RPE** cells and one for **H9** stem cells. 
+    Stars next to a dataset indicate datasets belonging to the current workspace. 
 
-    ![Growth curve plot](https://user-images.githubusercontent.com/289957/30704083-9225e570-9ebf-11e7-89f6-1f27e68bd570.png)
+* Examine the Growth Curve plot in the Analysis Plots panel. Note that there are now two curves: one for **RPE** cells and one for **H9** stem cells. 
+
+    ![Growth curve plot](https://user-images.githubusercontent.com/289957/37378305-10d56346-2705-11e8-8da1-7d2d30a25273.png)
 
     Note that the traces from **RPE** and **H9** cells come from separate datasets, or sources. A data source constitutes a single live-cell experiment, or simulation. Typically cells from the same experiment are imaged in the same well or a nearby well. Cells from the same dataset may contain more than one biosensor and multiple features per biosensor. There is one growth curve per data source. 
 
@@ -99,23 +101,25 @@ For certain datasets, we can also perform a virtual flow cytometry cell cycle an
 
     Note that there is a phase track because phase information is included in the dataset as an image feature. Future versions of the CCB may include the ability to estimate phase locations based on single cell data.
 
-    Examine the **Cell Cycle Analysis** plot that is now visible. It is constructed from time-lapse traces of individual cells using the formula described by Toettcher et al [1].
+* Examine the **Cell Cycle Analysis** plot that is now visible. It is constructed from time-lapse traces of individual cells using the formula described by Toettcher et al [1].
 
-    ![Cell cycle analysis plot](https://user-images.githubusercontent.com/289957/30704700-7a728738-9ec1-11e7-80b3-73697e7aba59.png)
+    ![Cell cycle analysis plot](https://user-images.githubusercontent.com/289957/37378406-6a86d60e-2705-11e8-8301-15e7e8c39a69.png)
 
     Note that a single cell cycle analysis is performed for each data source that contains phase information. Time series and growth curves are shown for all datasets with single-cell traces, but phase information is only shown when it is available.
 
     As we shall see, phase information can also be inferred using a computational model of cell cycle progression. 
 
-    Since the phase information is available for the **FUCCI Live-Cell Data**, we can overlay phase status onto single cell traces.
+***
+
+Since the phase information is available for the **FUCCI Live-Cell Data**, we can overlay phase status onto single cell traces.
 
 * Click on the _Show phase overlay_ button ![Show phases button](https://user-images.githubusercontent.com/289957/30704604-323e9dbc-9ec1-11e7-81e3-3f990ad1aa6a.png) to superimpose phase information onto single-cell traces.
 
-    ![Phase overlay](https://user-images.githubusercontent.com/289957/30705153-b0b2d2ac-9ec2-11e7-91f5-ef8b24978e7e.png)
+    ![Phase overlay](https://user-images.githubusercontent.com/289957/37378513-dea13994-2705-11e8-8fc9-2170d1c3a73d.png)
 
 * Click on the _Toggle time series display_ button next to one of the phase traces to show that phase trace in the Time Series plot.
 
-![Toggle phase trace time series display](https://user-images.githubusercontent.com/289957/31040527-4ef357a4-a556-11e7-9592-22e7ba6dca8b.png)
+    ![Toggle phase trace time series display](https://user-images.githubusercontent.com/289957/31040527-4ef357a4-a556-11e7-9592-22e7ba6dca8b.png)
 
 # Section II. Simulating and Perturbing the Cell Cycle
 
@@ -129,11 +133,13 @@ The **Map Visualization** in the left panel shows a representation of the curren
 
     ![Map mouseover](https://user-images.githubusercontent.com/289957/33613945-f95867ee-d9a3-11e7-8621-73def4677d4d.png)
 
-    Sliders below the Map Visualization enable the adjustment of model and simulation parameters. Click any phase in the Map Visualization to active the slider tabs for that phase (and vice versa). You can change models with the _Model_ dropdown above the Map Visualization. Only one model can be loaded at a time. Stars next to the model indicate models belonging to the current workspace. Future versions of the CCB will enable users to compare multiple models and simulation runs at the same time.
+***
 
-* Run a model simulation by clicking the green _Run simulation_ button. A red _Cancel simulation_ button will also appear to enable you to stop the simulation. Any error messages will appear in a red box below the _Run simulation_ button.
+Sliders below the Map Visualization enable the adjustment of model and simulation parameters. Click any phase in the Map Visualization to active the slider tabs for that phase (and vice versa). You can change models with the _Model_ dropdown above the Map Visualization. Only one model can be loaded at a time. Stars next to the model indicate models belonging to the current workspace. Future versions of the CCB will enable users to compare multiple models and simulation runs at the same time.
 
-    ![Run simulation button](https://user-images.githubusercontent.com/289957/30711565-26e743c2-9ed7-11e7-8ae4-fa2cf89f5bec.png)
+* Run a model simulation by clicking the green _Run simulation_ button. A red _Cancel simulation_ button will also appear to enable you to stop the simulation. Any error messages will appear in a red box below the _Run simulation_ button. Simulation progress through each cell, and through each phase per cell, are indicated by two progress bars.
+
+    ![Run simulation button](https://user-images.githubusercontent.com/289957/37378745-e1661b9e-2706-11e8-9c08-bd066f861312.png)
 
     Cell cycle progression is simulated for a number of individual cells, which can be adjusted using the _Number of cells_ slider.
 
@@ -145,7 +151,7 @@ The **Map Visualization** in the left panel shows a representation of the curren
 
     Note that the simulation also produced a **53BP1** trace and a **p21** trace. Recall that **53BP1** was measured in the **RPE-1 Cell Line Data** and can be directly compared to the simulation. However, **p21** is a new species present in the model that is not present in the experimental data. Simulating the expression of p21 could be useful for predicting its influence on cell cycle progression or for future experiments that measure p21 dynamics.
 
-* Run the model simulation again by clicking the green _Run simulation_ button.
+    * Run the model simulation again by clicking the green _Run simulation_ button.
 
     Note that the simulation output has changed, due to the stochastic nature of the simulation algorithm. The average trace should appear relatively similar, however.
 
@@ -193,7 +199,9 @@ Another way to alter the model is to change the way that species interact with e
   * Edit **Dataset Description** for your datasets in the format of ```cell_data_file_name:cell_data_description``` separated by semicolon for multiple datasets. The default descriptions use your data set file names which are populated automatically for you when you upload your own data and/or select system-provided data, but can be manually edited as needed. You can skip this input box if you are satisfied with the auto-populated defaults.
   * Click **Choose Files** button to choose ```xml``` ```SBML``` model files to upload from your local disk to the server. You can choose multiple files if needed by holding down ```SHIFT``` or ```CTRL``` key while clicking to select files. 
   * You can also create your own SBML model data where each subphase follows over each other by clicking **Create your own SBML model data** button to trigger a dialog popup as shown below. 
-![create_your_model](https://user-images.githubusercontent.com/476302/36874172-f230c65a-1d78-11e8-918c-4b6d836d5e4a.png)
+
+    ![create_your_model](https://user-images.githubusercontent.com/476302/36874172-f230c65a-1d78-11e8-918c-4b6d836d5e4a.png)
+
     You can then input all information in the dialog, and click **Create** button. You should then see a notification message in green notifying your model data file has been created successfully. A new button **Delete SBML model data you just created** should also be displayed above the green notification message that allows you to delete the model data you just created if needed and repeat this process to create a new model. Note that currently our model creation code includes three species, namely, ```PCNA```, ```p53BP1```, and ```p21```, with expression levels, species-phase interactions, and species-species interactions over each phase all set at reasonable default values. You can freely change these defaults from the left simulation control panel before starting simulation run in your guest playground workspace after it is created. As a future enhancement, we will allow users to input these information initially when creating their models.
   * Select existing system-provided SBML model data as needed if you want to compare your own model with system-provided model or compare system-provided model with your own datasets. You can select the first item ```None``` or skip this selection box if you don't want to include system-provided model in your workspace. 
   * Edit display name for your model in the format of ```model_data_file_name:model_data_display_name``` separated by semicolon for multiple models. The default display names use your model file names which are populated automatically for you when you upload your own model and/or select system-provided model, but can be manually edited as needed. You can skip this input box if you are satisfied with the auto-populated defaults.
