@@ -24,14 +24,14 @@ Welcome to the Cell Cycle Browser (CCB) tutorial. As you follow along the tutori
 
     ![Value tooltip](https://user-images.githubusercontent.com/289957/37376920-2f800f56-26fd-11e8-94ed-c23da517cb8f.png)
 
-    Time-series for individual cells can be visualized in the **Time Series** plot in the Analysis Plots panel. 
+    Time series for individual cells can be visualized in the **Time Series** plot in the Analysis Plots panel. 
 Selected average traces for an entire track are shown with thicker lines, and traces for individual cell traces are shown with thinner lines.
 
-* Plot a time-series of 53BP1 foci for an individual cell by clicking the _Toggle time-series display_ button next to a row of single-cell data in the **53BP1-mVenus** track. Note that time-series of all features for that cell (i.e. in other tracks) can be turned on or off using the green check mark or red x buttons.
+* Plot a time series of 53BP1 foci for an individual cell by clicking the _Toggle time-series display_ button next to a row of single-cell data in the **53BP1-mVenus** track. Note that time series of all features for that cell (i.e. in other tracks) can be turned on or off using the green check mark or red x buttons.
 
     ![Trace select](https://user-images.githubusercontent.com/289957/37377004-b9a9bb50-26fd-11e8-9b98-90cf58973408.png) 
 
-* Mouseover a particular time series to highlight it.
+* Mouseover a particular time series to highlight it. Note that the cell name for that 
 
     ![Time Series Plot](https://user-images.githubusercontent.com/289957/30702006-c2019164-9eb9-11e7-9b29-79b8efef3bd6.png)
 
@@ -87,7 +87,7 @@ For certain datasets, we can also perform a virtual flow cytometry cell cycle an
 
     ![Cell cycle analysis plot](https://user-images.githubusercontent.com/289957/30704700-7a728738-9ec1-11e7-80b3-73697e7aba59.png)
 
-    Note that a single cell cycle analysis is performed for each data source that contains phase information. Time-series and growth curves are shown for all datasets with single-cell traces, but phase information is only shown when it is available.
+    Note that a single cell cycle analysis is performed for each data source that contains phase information. Time series and growth curves are shown for all datasets with single-cell traces, but phase information is only shown when it is available.
 
     As we shall see, phase information can also be inferred using a computational model of cell cycle progression. 
 
