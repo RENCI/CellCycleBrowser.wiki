@@ -246,11 +246,9 @@ It can be useful to understand how well a given simulation run matches to certai
        
       ```Species```, comma-separated species names
       
-      ```Feature```, comma-separated feature names corresponding to each species defined above 
+      ```Feature```, comma-separated feature names corresponding to each species defined above
 
-      ```time step number in minutes```, comma-separated values corresponding to features of each species of each cell defined above
-         ...
-         time series data sequence with each row representing one time step
+      ```time step number in minutes```, comma-separated values corresponding to features of each species of each cell defined above                 
       ---
   * Select existing system-provided ```csv``` datasets as needed if you want to compare your own data with system-provided data. You can select the first item ```None``` or skip this selection box if you don't want to include system-provided datasets in your workspace. 
   * Edit **Dataset Display Name** for your selected datasets in the format of ```cell_data_file_name:cell_data_display_name``` separated by semicolon for multiple datasets. The default display names use your dataset file names which are populated automatically for you when you upload your own data and/or select system-provided data, but can be manually edited as needed. You can skip this input box if you are satisfied with the auto-populated defaults.
