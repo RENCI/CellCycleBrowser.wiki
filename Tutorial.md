@@ -231,7 +231,7 @@ It can be useful to understand how well a given simulation run matches to certai
   * Input **Workspace Name** and **Workspace Description** for your new workspace. These two fields are required in order to identify your workspace on the user interface. 
   * Click **Choose Files** button to choose ```csv``` datasets to upload from your local disk to the server. You can choose multiple datasets by holding down ```SHIFT``` or ```CTRL``` key while clicking to select files.
     * The ```csv``` datasets being uploaded must conform to the following format in order to load into the browser successfully:
-
+      >
       >**<begin metadata>**
       >
       >**Cell Line**, cell_line_value_specific_to_dataset
@@ -239,14 +239,18 @@ It can be useful to understand how well a given simulation run matches to certai
       >**Name**, name_specific_to_dataset
       >
       >Other optional comma-separated attribute-value pair metadata elements, one element pair per line 
-      ><end metadata>
+      >
+      >**<end metadata>**
+      >
       >**Cell**, comma-separated individual cell names corresponding to each species
+      > 
       >**Species**, comma-separated species names
+      >
       >**Feature**, comma-separated feature names corresponding to each species defined above 
+      >
       >time series data sequence with each row representing one time step in the following format:
       >time step number in minutes, comma-separated values corresponding to features of each species of each cell defined above
-      ```
-      
+      >
   * Select existing system-provided ```csv``` datasets as needed if you want to compare your own data with system-provided data. You can select the first item ```None``` or skip this selection box if you don't want to include system-provided datasets in your workspace. 
   * Edit **Dataset Display Name** for your selected datasets in the format of ```cell_data_file_name:cell_data_display_name``` separated by semicolon for multiple datasets. The default display names use your dataset file names which are populated automatically for you when you upload your own data and/or select system-provided data, but can be manually edited as needed. You can skip this input box if you are satisfied with the auto-populated defaults.
   * Edit **Dataset Description** for your datasets in the format of ```cell_data_file_name:cell_data_description``` separated by semicolon for multiple datasets. The default descriptions use your data set file names which are populated automatically for you when you upload your own data and/or select system-provided data, but can be manually edited as needed. You can skip this input box if you are satisfied with the auto-populated defaults.
