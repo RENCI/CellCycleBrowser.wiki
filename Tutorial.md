@@ -240,6 +240,7 @@ It can be useful to understand how well a given simulation run matches to certai
       ```Cell```, comma-separated individual cell names corresponding to each species       
       ```Species```, comma-separated species names      
       ```Feature```, comma-separated feature names corresponding to each species defined above
+
       ```time step number```, comma-separated values corresponding to feature of each species defined above 
       ***
   * Select existing system-provided ```csv``` datasets as needed if you want to compare your own data with system-provided data. You can select the first item ```None``` or skip this selection box if you don't want to include system-provided datasets in your workspace. 
