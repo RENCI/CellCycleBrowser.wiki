@@ -231,9 +231,13 @@ It can be useful to understand how well a given simulation run matches to certai
   * Input **Workspace Name** and **Workspace Description** for your new workspace. These two fields are required in order to identify your workspace on the user interface. 
   * Click **Choose Files** button to choose ```csv``` datasets to upload from your local disk to the server. You can choose multiple datasets by holding down ```SHIFT``` or ```CTRL``` key while clicking to select files.
     * The ```csv``` datasets being uploaded must conform to the following format in order to load into the browser successfully:
+
       >**<begin metadata>**
+      >
       >**Cell Line**, cell_line_value_specific_to_dataset
+      >
       >**Name**, name_specific_to_dataset
+      >
       >Other optional comma-separated attribute-value pair metadata elements, one element pair per line 
       ><end metadata>
       >**Cell**, comma-separated individual cell names corresponding to each species
