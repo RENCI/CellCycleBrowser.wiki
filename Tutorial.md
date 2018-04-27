@@ -240,10 +240,12 @@ It can be useful to understand how well a given simulation run matches to certai
       ```Cell```, comma-separated individual cell names corresponding to each species       
       ```Species```, comma-separated species names      
       ```Feature```, comma-separated feature names corresponding to each species defined above
+
       time series data follows with each row representing each time step:
+
       time step number, comma-separated values corresponding to feature of each species defined above 
       ***
-      Note that the required keywords are marked in the format above denoting they must be present in a valid csv dataset.
+      Note that the required keywords are marked in the format above denoting they must be present in a valid csv dataset. In addition, if a feature name contains ```phaseclassification```, case insensitive, that feature column will be used to classify time steps with the same number, e.g., 1, 2, or 3, into ```G1```, ```S```, or ```G2M``` phase, respectively. Refer to https://cellcycle.renci.org/cell_data_meta/u2os_cdt1_gemenin.csv/ for a sample valid csv dataset.
   * Select existing system-provided ```csv``` datasets as needed if you want to compare your own data with system-provided data. You can select the first item ```None``` or skip this selection box if you don't want to include system-provided datasets in your workspace. 
   * Edit **Dataset Display Name** for your selected datasets in the format of ```cell_data_file_name:cell_data_display_name``` separated by semicolon for multiple datasets. The default display names use your dataset file names which are populated automatically for you when you upload your own data and/or select system-provided data, but can be manually edited as needed. You can skip this input box if you are satisfied with the auto-populated defaults.
   * Edit **Dataset Description** for your datasets in the format of ```cell_data_file_name:cell_data_description``` separated by semicolon for multiple datasets. The default descriptions use your data set file names which are populated automatically for you when you upload your own data and/or select system-provided data, but can be manually edited as needed. You can skip this input box if you are satisfied with the auto-populated defaults.
