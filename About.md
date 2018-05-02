@@ -18,3 +18,9 @@ This work was supported by a medical research grant from W. M. Keck Foundation.
 To learn the full suite of functionalities of the tool, follow along in this [Cell Cycle Browser Tutorial](tutorial).
 
 Version number:  v1.0
+
+***
+The Cell Cycle Browser has been tested with:
+* Chrome v66.0.3359.139
+* Firefox v59.0.3
+* Safari v11.1
